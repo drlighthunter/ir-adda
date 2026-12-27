@@ -1,8 +1,11 @@
-# 🩻 The IR Fellows Kit
+# 🩻 IR Adda — The Global IR Fellows Kit
 
-**A curated, high-yield collection of free resources for Interventional Radiology residents, fellows, and early-career attendings worldwide.**
+**Your global hangout for Interventional Radiology.**  
+A curated, high-yield collection of free resources for residents, fellows, and early-career attendings worldwide.
 
-No fluff. No gatekeeping. Just the good stuff — the way a good senior would hand it to you.
+*Made in India. Built for the world.*
+
+No fluff. No gatekeeping. Just the good stuff — the way a good senior would hand it to you before the case.
 
 > **[✨ View the beautiful web version →](./index.html)**  
 > *Tip: Enable GitHub Pages on this repo (Settings → Pages → Deploy from branch) to publish it as a site.*
@@ -138,4 +141,7 @@ Contributions are welcome. If you know a free, high-yield, or open-source resour
 
 ---
 
-*Built for the IR community. Not affiliated with any society. Always verify clinical guidance against local protocols and primary sources.*
+*Created by [Dr. Sunil Kalmath (@drlighthunter)](https://github.com/drlighthunter) — Interventional Radiologist, Sri Shankara Cancer Hospital and Research Centre, Bengaluru.*  
+*Made in India 🌏 for the global IR community. Not affiliated with any society. Always verify clinical guidance against local protocols and primary sources.*
+
+**Connect:** [GitHub](https://github.com/drlighthunter) · [X (Twitter)](https://x.com/drlighthunter) · [Instagram](https://www.instagram.com/drlighthunter)
