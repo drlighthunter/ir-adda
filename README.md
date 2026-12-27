@@ -1,90 +1,141 @@
 # 🩻 The IR Fellows Kit
 
-A curated, "awesome-list" style collection of **free** and **open-source** resources for Interventional Radiology residents, fellows, and early-career attendings worldwide. 
+**A curated, high-yield collection of free resources for Interventional Radiology residents, fellows, and early-career attendings worldwide.**
 
-Inspired by the [founders-kit](https://github.com/avinash201199/founders-kit).
+No fluff. No gatekeeping. Just the good stuff — the way a good senior would hand it to you.
+
+> **[✨ View the beautiful web version →](./index.html)**  
+> *Tip: Enable GitHub Pages on this repo (Settings → Pages → Deploy from branch) to publish it as a site.*
+
+---
+
+## How to use this kit (the high-yield way)
+
+- **Before a case:** read a Radiology Assistant/Radiopaedia summary, then listen to a BackTable episode on the same procedure.
+- **After a case:** note what you learned and look up one guideline.
+- **Weekly:** one podcast, one article, one case review. Small reps compound fast.
 
 ---
 
 ## 📑 Table of Contents
+- [Start Here](#-start-here)
 - [International & Regional Societies](#-international--regional-societies)
-- [Reference & Guidelines](#-reference--guidelines)
-- [Free Online Textbooks & eBooks](#-free-online-textbooks--ebooks)
-- [Open Source Imaging Tools](#-open-source-imaging-tools)
-- [FOAMrad & Educational Platforms](#-foamrad--educational-platforms)
+- [Guidelines & Standards](#-guidelines--standards)
+- [Textbooks, FOAMrad & Learning Platforms](#-textbooks-foamrad--learning-platforms)
 - [Podcasts](#-podcasts)
-- [Video Lectures & Cases](#-video-lectures--cases)
+- [Video Lectures & Case Walkthroughs](#-video-lectures--case-walkthroughs)
 - [Clinical Tools & Calculators](#-clinical-tools--calculators)
+- [Open-Source Imaging & DICOM Tools](#-open-source-imaging--dicom-tools)
 - [Communities & Networking](#-communities--networking)
+- [Contributing](#-contributing)
+
+---
+
+## 🚀 Start Here
+
+*New to IR? Build your base, then build your reps.*
+
+1. **Learn the landscape** — [LearnIR.org](https://learnir.org/)  
+   Procedural overviews and trainee-friendly modules. Perfect for orientation and pre-case prep.
+2. **Build your core** — [SIR Resident, Fellow & Student Resources](https://sirweb.org/learning-center/ir-residents/)  
+   Residency Essentials & Fundamentals: the structured IR curriculum (vascular basics to oncology).
+3. **Think like an IR** — [BackTable Vascular & Interventional](https://www.backtable.com/shows/vi)  
+   Real operators walking through real cases — indications, technique, pitfalls, and practice wisdom.
+4. **Revise & go deep** — [Radiopaedia (Interventional Radiology)](https://radiopaedia.org/articles/interventional-radiology)  
+   The go-to wiki for anatomy, procedures, and quick, reliable refreshers.
 
 ---
 
 ## 🌍 International & Regional Societies
-*The primary professional bodies for IR worldwide.*
-- [SIR (Society of Interventional Radiology)](https://www.sirweb.org/) - North America.
-- [CIRSE (Cardiovascular and Interventional Radiological Society of Europe)](https://www.cirse.org/) - Europe.
-- [APSCVIR (Asia Pacific Society of Cardiovascular and Interventional Radiology)](https://www.apscvir.org/) - Asia-Pacific.
-- [PAIRS (Pan Arab Interventional Radiology Society)](https://pairs.ae/) - Arab World.
-- [ISVIR (Indian Society of Vascular and Interventional Radiology)](https://isvir.org/) - India.
-- [SIO (Society of Interventional Oncology)](https://www.sio-central.org/) - Global Interventional Oncology specialist body.
-- [SPIR (Society for Pediatric Interventional Radiology)](https://spir.org/) - Global Pediatric IR body.
+*The professional homes of IR — guidelines, education, conferences, and community.*
 
-## 📚 Reference & Guidelines
-*Essential society guidelines for daily practice.*
-- [SIR Practice Guidelines](https://www.sirweb.org/practice-resources/quality-improvement-and-evidence-based-guidelines/) - Free access to JVIR standards.
-- [CIRSE Standards of Practice](https://www.cirse.org/education/standards-of-practice/) - Open access clinical practice guidelines.
-- [ACR Appropriateness Criteria](https://www.acr.org/Clinical-Resources/ACR-Appropriateness-Criteria) - Evidence-based evaluative tools.
-- [NICE Guidelines](https://www.nice.org.uk/guidance) - UK clinical guidance.
+- [SIR (Society of Interventional Radiology)](https://www.sirweb.org/) — North America. Guidelines, JVIR, education, and the RFS community.
+- [CIRSE (Cardiovascular and Interventional Radiological Society of Europe)](https://www.cirse.org/) — Europe. Standards of practice, CIRSE Academy, and congress.
+- [APSCVIR (Asia Pacific Society of CVIR)](https://www.apscvir.org/) — Asia-Pacific.
+- [PAIRS (Pan Arab Interventional Radiology Society)](https://pairs.ae/) — Arab World.
+- [ISVIR (Indian Society of Vascular and Interventional Radiology)](https://isvir.org/) — India.
+- [SIO (Society of Interventional Oncology)](https://www.sio-central.org/) — Global interventional oncology.
+- [SPIR (Society for Pediatric Interventional Radiology)](https://spir.org/) — Global pediatric IR.
 
-## 📖 Free Online Textbooks & eBooks
-*High-quality digital books for deep learning.*
-- [ESR Modern Radiology eBook](https://info.myesr.org/ebook/) - A comprehensive, free digital radiology textbook from the European Society of Radiology.
-- [Radiology Assistant (IR Section)](https://radiologyassistant.nl/interventional-radiology) - Peer-reviewed, book-style articles with annotated imaging.
-- [StatPearls (IR Articles)](https://www.statpearls.com/search?q=Interventional+Radiology) - Massive database of open-access procedural reviews.
-- [Wiki-Radiology](https://www.wikiradiology.com/) - A collaborative, open-source radiology encyclopedia.
+## 📚 Guidelines & Standards
+*The documents you actually cite on rounds.*
 
-## 💻 Open Source Imaging Tools
-*Essential free software for DICOM viewing and research.*
-- [Horos](https://horosproject.org/) - Free medical image viewer for Mac.
-- [3D Slicer](https://www.slicer.org/) - Advanced software for segmentation and 3D visualization.
-- [ITK-SNAP](http://www.itksnap.org/) - Specialised for 3D image segmentation.
-- [Orthanc](https://www.orthanc-server.com/) - Lightweight, open-source DICOM server.
-- [Weasis](https://www.weasis.org/) - Open-source, cross-platform viewer.
+- [SIR Practice Guidelines](https://www.sirweb.org/practice-resources/toolkits/sir-practice-guidelines/) — Consensus guidelines, position statements, and QI standards.
+- [CIRSE Standards of Practice](https://www.cirse.org/education/standards-of-practice/) — Open-access European clinical practice documents.
+- [ACR Appropriateness Criteria](https://www.acr.org/Clinical-Resources/ACR-Appropriateness-Criteria) — Evidence-based guidance for imaging and intervention.
+- [NICE Guidance](https://www.nice.org.uk/guidance) — UK national guidance, including interventional procedure reviews.
+- [SIR Periprocedural Anticoagulation Guidelines](https://www.sirweb.org/practice-resources/toolkits/anticoagulation-guidelines/) — The "can I do this on this blood thinner?" reference.
 
-## 🧠 FOAMrad & Educational Platforms
-*Free Open Access Meducation hubs and question banks.*
-- [Radiopaedia - Interventional Section](https://radiopaedia.org/articles/interventional-radiology) - The gold-standard wiki resource.
-- [TeachingIR.com](https://teachingir.com/) - Free IR education site with question banks and residency-curated content.
-- [LearnIR.org](https://learnir.org/) - Procedural overviews and educational modules for trainees.
-- [GEST eLearning (Free Tier)](https://gestelearning.org/) - High-level embolization and IO lectures (requires free registration).
-- [RadioGyan (IR Hub)](https://radiogyan.com/interventional-radiology/) - Aggregated hub of IR FOAMed resources.
+## 📖 Textbooks, FOAMrad & Learning Platforms
+*Your digital bookshelf and study bench.*
+
+- [Radiopaedia — Interventional Radiology](https://radiopaedia.org/articles/interventional-radiology) — Gold-standard wiki for cases, articles, and procedure anatomy.
+- [Radiology Assistant](https://radiologyassistant.nl/) — Peer-reviewed, book-style articles with annotated imaging.
+- [ESR Modern Radiology eBook](https://info.myesr.org/ebook/) — Free, comprehensive digital radiology textbook (ESR).
+- [LearnIR.org](https://learnir.org/) — Procedural overviews and educational modules built for trainees.
+- [TeachingIR.com](https://teachingir.com/) — Residency-curated IR education with question banks.
+- [StatPearls (IR/Procedure Reviews)](https://www.statpearls.com/search?q=Interventional+Radiology) — Open-access, peer-reviewed clinical/procedural reviews.
+- [GEST eLearning (Free tier)](https://gestelearning.org/) — High-quality embolization and interventional oncology lectures.
+- [RadioGyan — IR Resource Hub](https://radiogyan.com/interventional-radiology/) — Aggregated hub of IR FOAMed resources.
+- [Dott IR — Open Library](https://dott-ir.com/) — Open library for IR and image-guided surgery (webinars, handbook, junior-focused).
+- [SIR Residency Essentials & Fundamentals](https://sirweb.org/learning-center/ir-residents/) — Structured curriculum covering core IR topics.
 
 ## 🎧 Podcasts
-*High-yield audio for commutes and downtime.*
-- [BackTable Innovation](https://www.backtable.com/podcasts/vi) - Premier technique and practice deep-dives.
-- [The Kinked Wire](https://www.sirweb.org/learning-center/the-kinked-wire-podcast/) - Official podcast of SIR RFS.
-- [CIRSE Podcast](https://www.cirse.org/education/podcasts/) - Insights from European IR leaders.
-- [The Sound of IR](https://thesoundofir.com/) - Focuses on medical students and junior trainees.
+*Turn your commute into call prep.*
 
-## 🎥 Video Lectures & Cases
-*Procedural walk-throughs and grand rounds.*
-- [Medical Wysdom](https://www.medicalwysdom.ai/library) - Ultra-short clinical videos ("Pearls") and private clinician forum.
-- [Miami Vascular YouTube](https://www.youtube.com/user/MiamiVascular) - Excellent procedural technique walk-throughs.
-- [SIR RFS YouTube](https://www.youtube.com/channel/UCyD6_q0716K6zFasN79M4oA) - Webinars and lectures specifically for residents and fellows.
-- [Stanford IR YouTube](https://www.youtube.com/c/StanfordIR) - Academic grand rounds and trainee content.
+- [BackTable Vascular & Interventional](https://www.backtable.com/shows/vi) — **Top pick.** Real case walkthroughs: indications, technique, pitfalls, and practice wisdom.
+- [BackTable Innovation](https://www.backtable.com/shows/innovation) — IR meets devices, startups, and the future of the field.
+- [The Kinked Wire (SIR RFS)](https://www.sirweb.org/learning-center/the-kinked-wire-podcast/) — By trainees, for trainees. Training, careers, and real talk.
+- [CIRSE Podcast](https://www.cirse.org/education/podcasts/) — Insights from European IR leaders.
+- [The Sound of IR](https://www.thesoundofir.com/) — A welcoming entry point for medical students and junior trainees.
 
-## 📱 Clinical Tools & Calculators
-*Tools for patient workup and risk stratification.*
-- [MDCalc](https://www.mdcalc.com/) - Standard clinical scores (MELD, Child-Pugh, etc.).
-- [NKF eGFR Calculator](https://www.kidney.org/professionals/kdoqi/gfr_calculator) - Essential CIN risk assessment.
+## 🎥 Video Lectures & Case Walkthroughs
+*See the procedure. Understand the anatomy. Watch the decision-making.*
 
-## 🌍 Communities & Networking
-*Where the global IR community gathers.*
-- **X (Twitter):** [#IRad](https://twitter.com/search?q=%23IRad), [#FOAMrad](https://twitter.com/search?q=%23FOAMrad), [#TwitIR](https://twitter.com/search?q=%23TwitIR).
-- [SIR Connect](https://connect.sirweb.org/home) - Case discussions and advice.
-- **Reddit:** [r/Radiology](https://www.reddit.com/r/Radiology/) and [r/medicalschool](https://www.reddit.com/r/medicalschool/).
+- [Miami Vascular (YouTube)](https://www.youtube.com/user/MiamiVascular) — Dr. Shivank Bhatia's procedural technique walk-throughs. Practical and straight to the point.
+- [SIR RFS YouTube](https://www.youtube.com/@SIRRFS) — Webinars and lectures made for residents and fellows.
+- [Stanford IR (YouTube)](https://www.youtube.com/@StanfordIR) — Academic grand rounds and trainee-oriented content.
+- [Medical Wysdom](https://www.medicalwysdom.ai/library) — Ultra-short clinical "pearls" in video form.
+- [CIRSE Education & Library](https://www.cirse.org/education/) — European IR education hub with lectures and learning material.
+
+## 🧮 Clinical Tools & Calculators
+*Pocket tools for pre-procedure workup and quick decisions.*
+
+- [MDCalc](https://www.mdcalc.com/) — MELD, Child-Pugh, Wells, CHA₂DS₂-VASc, and hundreds more.
+- [SIR Guidelines App](https://www.sirweb.org/practice-resources/mobile-apps/) — Point-of-care SIR guidelines, including periprocedural anticoagulation.
+- [Rad At Hand](https://radathand.com/) — Radiology calculators and reporting helpers (TI-RADS, LI-RADS, etc.).
+- [NKF eGFR Calculator](https://www.kidney.org/professionals/kdoqi/gfr_calculator) — Quick renal function check before contrast.
+- [QxMD Calculate](https://qxmd.com/calculate) — Clean, trusted medical calculator library.
+- [SATMIX](https://www.satmix.app/) — IR embolization calculator (lipiodol/glue ratios and mix math).
+
+## 💻 Open-Source Imaging & DICOM Tools
+*View, segment, plan, and learn — without expensive licenses.*
+
+- [Horos](https://horosproject.org/) — Free DICOM viewer for Mac.
+- [3D Slicer](https://www.slicer.org/) — Powerful open-source platform for segmentation and 3D visualization.
+- [ITK-SNAP](http://www.itksnap.org/) — Fast, focused 3D image segmentation.
+- [Orthanc](https://www.orthanc-server.com/) — Lightweight, open-source DICOM server.
+- [Weasis](https://nroduit.github.io/en/) — Versatile, cross-platform DICOM viewer.
+
+## 🤝 Communities & Networking
+*IR is a small world and a generous one.*
+
+- [SIR Connect](https://connect.sirweb.org/home) — SIR community forum for case discussions and advice.
+- [SIR Resident, Fellow & Student Section](https://www.sirweb.org/learning-center/ir-residents/) — Trainee hub: resources, mentorship, webinars, scholarships.
+- [X (Twitter): #IRad](https://x.com/search?q=%23IRad) — Also follow #VIRad, #FOAMrad, #TwitIR.
+- [Reddit r/Radiology](https://www.reddit.com/r/Radiology/) — Active radiology community for questions and career perspectives.
 
 ---
 
-### 🤝 Contributing
-Contributions are highly welcome! If you know of a free, high-quality, or open-source resource that benefits the global IR community, please submit a pull request or open an issue.
+## 🤝 Contributing
+
+Contributions are welcome. If you know a free, high-yield, or open-source resource that benefits the global IR community:
+
+1. Open an issue with the resource name, link, and why it's useful.
+2. Or submit a pull request.
+
+**Quality bar:** free (or meaningfully free), reputable, practical for IR trainees, and globally relevant.
+
+---
+
+*Built for the IR community. Not affiliated with any society. Always verify clinical guidance against local protocols and primary sources.*
