@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IR Adda EBIR/IR practice question bank — original practice MCQs and case vignettes mapped to IR domains. Built for revision, not as official EBIR questions.">
+  <title>EBIR Question Bank — IR Adda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#1f1a17;--ink-muted:#5c534b;--paper:#FAF6F1;--paper-card:#FFFDFB;--line:#E8DDD0;--teal:#D95C2A;--teal-soft:#FBF0E8;--leaf:#1F6A5A;--leaf-soft:#E7F2EE;--radius:14px;--shadow:0 2px 10px rgba(31,26,23,.05);}
+    *{box-sizing:border-box} body{margin:0;font-family:'DM Sans',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+    a{color:var(--teal)} .wrap{width:min(100% - 40px,1100px);margin-inline:auto}
+    .nav{position:sticky;top:0;background:rgba(250,246,241,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:10}
+    .nav-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;flex-wrap:wrap}
+    .brand{font-weight:700;text-decoration:none;color:var(--ink);font-size:18px}.brand span{color:var(--teal)}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;cursor:pointer}
+    .btn-primary{background:var(--teal);color:#fff;border-color:var(--teal)}
+    .hero{padding:40px 0 20px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+    h1{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(34px,5vw,56px);line-height:1.05;margin:10px 0 12px;font-weight:400}
+    h1 .italic{font-style:italic;color:var(--teal)}
+    .lead{color:var(--ink-muted);max-width:820px;font-size:17px}
+    .disclaimer{margin-top:18px;padding:14px 16px;background:#fff7ed;border:1px solid #f3dccb;border-radius:12px;color:#7a3a1a;font-size:14px}
+    .toolbar{display:grid;grid-template-columns:1fr 220px 220px;gap:12px;margin:24px 0}
+    input,select{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;font:inherit}
+    .stats{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 20px}
+    .pill{padding:8px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:13px;color:var(--ink-muted)}
+    .q{background:var(--paper-card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-bottom:14px;box-shadow:var(--shadow)}
+    .q-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+    .q-id{font-weight:700;color:var(--teal);font-size:13px}
+    .tag{font-size:12px;padding:5px 9px;border-radius:999px;background:var(--teal-soft);color:#9a3f18}
+    .domain{font-size:12px;color:var(--ink-muted)}
+    .stem{font-size:16px;margin:8px 0 12px}
+    .options{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+    .options li{padding:10px 12px;border:1px solid var(--line-light);border-radius:10px;background:#fff}
+    .options li.correct{border-color:#b7dccf;background:var(--leaf-soft)}
+    .options li.wrong{border-color:#f1c9b8;background:#fff6f2}
+    .answer{margin-top:12px;padding:12px 14px;background:#f7faf8;border:1px solid #d8e8e2;border-radius:10px;display:none}
+    .answer.show{display:block}
+    .actions{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+    .small{font-size:13px;color:var(--ink-muted)}
+    .footer{padding:30px 0 50px;color:var(--ink-muted);font-size:14px}
+    @media (max-width:800px){.toolbar{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="./index.html">IR <span>Adda</span></a>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn" href="./index.html">Home</a>
+        <a class="btn" href="./ebir-question-bank.json" target="_blank">Download JSON</a>
+        <a class="btn btn-primary" href="https://github.com/drlighthunter/ir-adda" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </nav>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">Exam Prep / EBIR & IR Boards</div>
+      <h1>EBIR Question <span class="italic">Bank.</span></h1>
+      <p class="lead">An original, practical IR question bank for EBIR-style and DrNB/DM IR revision. Covers vascular, non-vascular, oncology, neuro, safety, and procedural decision-making. Use it to test reasoning, not just recall.</p>
+      <div class="disclaimer"><strong>Disclaimer:</strong> These are original practice questions created for education. They are <strong>not</strong> official EBIR exam questions and are not affiliated with CIRSE/EBIR. Always verify against current CIRSE/SIR guidelines, local protocols, and the European Curriculum & Syllabus for IR.</div>
+    </section>
+
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Search topic, e.g. TIPS, endoleak, Y-90, DVT, stroke..." aria-label="Search questions">
+      <select id="domain"><option value="all">All domains</option></select>
+      <select id="mode">
+        <option value="study">Study mode (show answers)</option>
+        <option value="quiz">Quiz mode (hide answers)</option>
+      </select>
+    </div>
+    <div class="stats">
+      <span class="pill" id="count">Loading...</span>
+      <span class="pill" id="shown"></span>
+      <span class="pill">Tip: use Quiz mode, answer mentally, then reveal.</span>
+    </div>
+    <div id="list"></div>
+
+    <div class="footer">
+      <p>Built by Dr. Sunil Kalmath for IR Adda. Free to use for learning. If you spot an error, open a GitHub issue/PR.</p>
+      <p>Official EBIR resources: <a href="https://cirse.org/certification/ebir/how-to-prepare" target="_blank" rel="noopener">CIRSE How to Prepare</a> · <a href="https://www.cirse.org/education/ebir/european-curriculum-and-syllabus-for-interventional-radiology/" target="_blank" rel="noopener">European Curriculum & Syllabus</a> · <a href="https://cirse.org/wp-content/uploads/2024/03/EBIR-Sample-Questions_general-clinical-practice_English.pdf" target="_blank" rel="noopener">Official Sample Questions PDF</a></p>
+    </div>
+  </main>
+<script>
+let QUESTIONS = [];
+const list = document.getElementById('list');
+const search = document.getElementById('search');
+const domain = document.getElementById('domain');
+const mode = document.getElementById('mode');
+const count = document.getElementById('count');
+const shown = document.getElementById('shown');
+
+function esc(s){return String(s).replace(/[&<>"]/g, m=>({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;' }[m]));}
+
+function render(){
+  const q = search.value.trim().toLowerCase();
+  const d = domain.value;
+  const quiz = mode.value === 'quiz';
+  const filtered = QUESTIONS.filter(item => {
+    const inDomain = d === 'all' || item.domain === d;
+    const hay = (item.id+' '+item.domain+' '+item.stem+' '+item.options.join(' ')+' '+item.explanation+' '+(item.tags||'')).toLowerCase();
+    const inSearch = !q || hay.includes(q);
+    return inDomain && inSearch;
+  });
+  shown.textContent = `Showing ${filtered.length} of ${QUESTIONS.length}`;
+  list.innerHTML = filtered.map(item => {
+    const opts = item.options.map((o,i)=>{
+      const letter = String.fromCharCode(65+i);
+      const isCorrect = letter === item.answer;
+      return `<li data-letter="${letter}" data-correct="${isCorrect?'1':'0'}"><strong>${letter}.</strong> ${esc(o)}</li>`;
+    }).join('');
+    return `<article class="q" data-id="${esc(item.id)}">
+      <div class="q-head">
+        <div>
+          <div class="q-id">${esc(item.id)} · <span class="domain">${esc(item.domain)}</span></div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <span class="tag">${esc(item.type === 'case' ? 'Case vignette' : 'MCQ')}</span>
+          <span class="tag">${esc((item.tags||'').split(',')[0]||'IR')}</span>
+        </div>
+      </div>
+      <div class="stem">${esc(item.stem)}</div>
+      <ul class="options">${opts}</ul>
+      <div class="actions">
+        <button class="btn" onclick="toggleAnswer('${esc(item.id)}')">${quiz ? 'Reveal answer' : 'Hide/show answer'}</button>
+        <span class="small">Click an option to self-check.</span>
+      </div>
+      <div class="answer ${quiz ? '' : 'show'}" id="ans-${esc(item.id)}">
+        <strong>Answer: ${esc(item.answer)}</strong>
+        <div style="margin-top:6px;color:#35544b">${esc(item.explanation)}</div>
+      </div>
+    </article>`;
+  }).join('') || '<div class="q">No questions match your filter.</div>';
+
+  list.querySelectorAll('.options li').forEach(li => {
+    li.style.cursor = 'pointer';
+    li.addEventListener('click', () => {
+      const ul = li.parentElement;
+      ul.querySelectorAll('li').forEach(x=>x.classList.remove('correct','wrong'));
+      const correct = li.dataset.correct === '1';
+      li.classList.add(correct ? 'correct' : 'wrong');
+      if(!correct){
+        const good = ul.querySelector('li[data-correct="1"]');
+        if(good) good.classList.add('correct');
+      }
+      const card = ul.closest('.q');
+      const ans = card.querySelector('.answer');
+      ans.classList.add('show');
+    });
+  });
+}
+
+window.toggleAnswer = function(id){
+  const el = document.getElementById('ans-'+id);
+  if(el) el.classList.toggle('show');
+}
+
+fetch('./ebir-question-bank.json')
+  .then(r=>r.json())
+  .then(data => {
+    QUESTIONS = data.questions || [];
+    count.textContent = `${QUESTIONS.length} original practice questions`;
+    const domains = [...new Set(QUESTIONS.map(q=>q.domain))];
+    domains.forEach(d => {
+      const opt = document.createElement('option');
+      opt.value = d; opt.textContent = d;
+      domain.appendChild(opt);
+    });
+    render();
+  })
+  .catch(err => {
+    count.textContent = 'Failed to load question bank.';
+    list.innerHTML = '<div class="q">Could not load ebir-question-bank.json. If you are viewing locally, serve the folder with a local web server.</div>';
+    console.error(err);
+  });
+
+search.addEventListener('input', render);
+domain.addEventListener('change', render);
+mode.addEventListener('change', render);
+</script>
+</body>
+</html>

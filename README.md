@@ -75,8 +75,9 @@ No fluff. No gatekeeping. Just the good stuff — the way a good senior would ha
 - [EBIR Sample Questions — Clinical Case Scenarios](https://cirse.org/certification/ebir/how-to-prepare) — Official case-scenario format (see "How to prepare" for case scenario samples/guidance).
 - [EBIR Practice Questions — Clinical Case Scenarios (CIRSE Academy)](https://cirse.org/courses/ebir-practice-questions-clinical-case-scenarios) — Timed practice cases matching EBIR format (CIRSE resource).
 - [CIRSE Library (EBIR preparation)](https://library.cirse.org/) — Lectures and courses mapped to the curriculum (CIRSE login/membership as applicable).
+- [IR Adda EBIR Practice Question Bank (original, 157 Qs)](https://drlighthunter.github.io/ir-adda/ebir-question-bank.html) — Topic-wise original practice MCQs/case vignettes for revision (not official EBIR questions). JSON: [ebir-question-bank.json](./ebir-question-bank.json).
 
-*Tip: Build revision around the European Curriculum & Syllabus. Do the official sample questions early to calibrate style, then drill weak domains.*
+*Tip: Build revision around the European Curriculum & Syllabus. Do the official sample questions early to calibrate style, then drill weak domains. Use the IR Adda bank for daily reps (quiz mode), and always cross-check explanations with current guidelines.*
 
 ## 🌍 International & Regional Societies
 *The professional homes of IR — guidelines, education, conferences, and community.*

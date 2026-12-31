@@ -1,0 +1,2363 @@
+{
+  "title": "IR Adda EBIR/IR Practice Question Bank",
+  "version": "1.0",
+  "disclaimer": "Original practice questions for education. Not official EBIR exam questions. Verify with current guidelines (CIRSE/SIR/ESR).",
+  "count": 157,
+  "questions": [
+    {
+      "id": "EBIR-001",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "A 65-year-old man on warfarin (INR 2.8) needs an elective nephrostomy (high bleeding risk). What is the most appropriate periprocedural management?",
+      "options": [
+        "Proceed without change",
+        "Withhold warfarin and aim for INR <1.8; consider bridging per local protocol",
+        "Give vitamin K 10 mg IV and proceed immediately",
+        "Transfuse FFP and proceed without checking INR"
+      ],
+      "answer": "B",
+      "explanation": "Elective high bleeding-risk procedures generally require correction of warfarin to target INR (commonly <1.8 for high-risk IR procedures per SIR/CIRSE anticoagulation guidance) with appropriate bridging when indicated. Always follow local protocol and individual risk.",
+      "tags": "anticoagulation,inr,nephrostomy"
+    },
+    {
+      "id": "EBIR-002",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "Which statement about iodinated contrast-associated acute kidney injury (PC-AKI) is most accurate?",
+      "options": [
+        "It is common in patients with normal renal function",
+        "Risk is highest in patients with severe CKD (eGFR <30), especially with diabetes or acute illness; IV hydration is the main preventive measure",
+        "N-acetylcysteine is the most effective proven prevention",
+        "Metformin must be stopped permanently after contrast"
+      ],
+      "answer": "B",
+      "explanation": "PC-AKI risk is mainly in severe CKD/unstable renal function; prevention is risk assessment and IV volume expansion with isotonic saline. NAC evidence is weak. Metformin is withheld temporarily in at-risk patients per guidelines, not permanently in all.",
+      "tags": "contrast,renal,aki"
+    },
+    {
+      "id": "EBIR-003",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "During a fluoroscopic procedure, which action most effectively reduces operator radiation dose?",
+      "options": [
+        "Standing closer to the patient",
+        "Increasing frame rate",
+        "Maximizing distance from source/patient and using shielding/collimation",
+        "Using magnification routinely"
+      ],
+      "answer": "C",
+      "explanation": "Dose follows inverse-square law; distance is powerful. Also reduce time, use shielding, collimate, use pulsed/low-dose fluoro, avoid unnecessary magnification.",
+      "tags": "radiation,safety"
+    },
+    {
+      "id": "EBIR-004",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "A patient develops sudden hypotension, bronchospasm, and urticaria minutes after iodinated contrast. First-line drug is:",
+      "options": [
+        "IV hydrocortisone 200 mg",
+        "IM adrenaline (epinephrine) 0.5 mg (1:1000) anterolateral thigh",
+        "IV chlorpheniramine only",
+        "IV saline alone"
+      ],
+      "answer": "B",
+      "explanation": "Anaphylaxis: immediate IM adrenaline is first-line, plus airway/oxygen/fluids. Steroids/antihistamines are adjuncts, not first-line.",
+      "tags": "contrast,anaphylaxis,emergency"
+    },
+    {
+      "id": "EBIR-005",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "For a low bleeding-risk procedure (e.g., superficial drainage) in a patient on aspirin, the usual recommendation is:",
+      "options": [
+        "Stop aspirin for 7-10 days always",
+        "Continue aspirin in most cases",
+        "Switch to clopidogrel",
+        "Give platelet transfusion"
+      ],
+      "answer": "B",
+      "explanation": "Aspirin is commonly continued for low bleeding-risk IR procedures; balance thrombotic risk. Always check local/SIR-CIRSE guidance for specific procedure risk.",
+      "tags": "antiplatelet,aspirin"
+    },
+    {
+      "id": "EBIR-006",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "The most appropriate immediate management of a large groin hematoma with hypotension after femoral access is:",
+      "options": [
+        "Discharge with compression bandage",
+        "Manual compression, resuscitation, ultrasound/CT assessment, and urgent vascular surgery/endovascular repair if needed",
+        "Start antibiotics only",
+        "Observe for 24 hours without imaging"
+      ],
+      "answer": "B",
+      "explanation": "Suspect access-site hemorrhage/ pseudoaneurysm/arterial injury. Stabilize (ABC), compress, image, and escalate for endovascular or surgical control.",
+      "tags": "access,complication,hematoma"
+    },
+    {
+      "id": "EBIR-007",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "Which sedative has a specific reversal agent?",
+      "options": [
+        "Propofol",
+        "Fentanyl and midazolam",
+        "Ketamine only",
+        "Dexmedetomidine only"
+      ],
+      "answer": "B",
+      "explanation": "Midazolam is reversed by flumazenil; opioids (fentanyl) by naloxone. Propofol has no specific reversal agent.",
+      "tags": "sedation,pharmacology"
+    },
+    {
+      "id": "EBIR-008",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "ALARA in IR practice means:",
+      "options": [
+        "Use highest image quality regardless of dose",
+        "Keep radiation exposure As Low As Reasonably Achievable",
+        "Only protect patients, not staff",
+        "Avoid fluoroscopy completely"
+      ],
+      "answer": "B",
+      "explanation": "ALARA principle: minimize exposure while maintaining diagnostic/therapeutic adequacy.",
+      "tags": "radiation,alara"
+    },
+    {
+      "id": "EBIR-009",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "Best measure to reduce contrast volume in a CKD patient during angiography:",
+      "options": [
+        "Use CO2 angiography where appropriate and limit iodinated contrast with careful technique",
+        "Increase magnification views",
+        "Use higher osmolar contrast",
+        "Avoid hydration"
+      ],
+      "answer": "A",
+      "explanation": "CO2 angiography (below diaphragm, with cautions) and meticulous technique can reduce iodinated contrast. Hydration is also important.",
+      "tags": "contrast,ckd,co2"
+    },
+    {
+      "id": "EBIR-010",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "case",
+      "stem": "A 72-year-old woman on clopidogrel for a recent coronary stent needs urgent percutaneous cholecystostomy for sepsis. INR 1.2, platelets 180k. Best approach?",
+      "options": [
+        "Delay until clopidogrel stopped for 5 days",
+        "Proceed urgently; transhepatic route preferred, optimize support, multidisciplinary risk-benefit decision",
+        "Give tPA",
+        "Cancel procedure and treat with antibiotics only despite deterioration"
+      ],
+      "answer": "B",
+      "explanation": "Cholecystostomy is often lifesaving in septic cholecystitis. It can be performed with bleeding precautions; antiplatelets increase risk but urgency may outweigh. Discuss risk/benefit and proceed with safest technique.",
+      "tags": "biliary,antiplatelet,urgent"
+    },
+    {
+      "id": "EBIR-011",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "The most common endoleak after EVAR is:",
+      "options": [
+        "Type I",
+        "Type II",
+        "Type III",
+        "Type IV"
+      ],
+      "answer": "B",
+      "explanation": "Type II (branch vessel retrograde flow, e.g. lumbar/IMA) is most common. Type I/III are high-pressure leaks requiring urgent repair.",
+      "tags": "evar,endoleak,aorta"
+    },
+    {
+      "id": "EBIR-012",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "A Type Ia endoleak after EVAR means:",
+      "options": [
+        "Retrograde flow from lumbar artery",
+        "Inadequate seal at proximal graft attachment",
+        "Graft fabric porosity",
+        "Graft component separation"
+      ],
+      "answer": "B",
+      "explanation": "Type Ia = proximal seal failure; Type Ib = distal seal. Both are high-pressure and usually need intervention.",
+      "tags": "evar,endoleak"
+    },
+    {
+      "id": "EBIR-013",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "In acute limb ischemia (Rutherford IIb), the key finding is:",
+      "options": [
+        "No sensory or motor loss",
+        "Mild sensory loss only",
+        "Sensory loss plus mild-moderate motor deficit (threatened limb)",
+        "Profound paralysis and anesthesia (irreversible)"
+      ],
+      "answer": "C",
+      "explanation": "Rutherford IIb = immediately threatened limb with sensory and motor deficit; needs urgent revascularization.",
+      "tags": "ali,rutherford"
+    },
+    {
+      "id": "EBIR-014",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "For a focal common iliac artery stenosis (TASC A/B) in claudication after failed conservative therapy, preferred first-line endovascular option is usually:",
+      "options": [
+        "Primary stenting/angioplasty per lesion characteristics",
+        "Aortobifemoral bypass in all cases",
+        "Amputation",
+        "No treatment"
+      ],
+      "answer": "A",
+      "explanation": "Focal iliac disease responds well to endovascular therapy (angioplasty +/- stent) with good patency.",
+      "tags": "iliac,pad"
+    },
+    {
+      "id": "EBIR-015",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "A pulsatile groin mass 2 days after femoral catheterization with yin-yang flow on Doppler suggests:",
+      "options": [
+        "AV fistula",
+        "Pseudoaneurysm",
+        "DVT",
+        "Lymphocele only"
+      ],
+      "answer": "B",
+      "explanation": "Pseudoaneurysm: to-and-fro flow at neck, yin-yang sac. AVF shows high-velocity arterialized venous flow.",
+      "tags": "access,pseudoaneurysm"
+    },
+    {
+      "id": "EBIR-016",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "First-line treatment for a small, stable femoral pseudoaneurysm:",
+      "options": [
+        "Immediate open surgery in all",
+        "Ultrasound-guided compression or thrombin injection (depending on anatomy/size)",
+        "Systemic heparin",
+        "Ignore"
+      ],
+      "answer": "B",
+      "explanation": "US-guided thrombin injection is common for suitable pseudoaneurysms; compression is alternative. Surgery for failed/unsuitable cases or rupture/ischemia.",
+      "tags": "pseudoaneurysm,thrombin"
+    },
+    {
+      "id": "EBIR-017",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "case",
+      "stem": "A 78-year-old man presents with sudden abdominal/back pain and hypotension. Known 6 cm AAA. CT shows ruptured AAA. Anatomy suitable for EVAR. Best management?",
+      "options": [
+        "Elective EVAR next week",
+        "Immediate resuscitation and emergent repair (EVAR or open) per local capability/anatomy",
+        "Discharge on analgesics",
+        "CT follow-up in 6 months"
+      ],
+      "answer": "B",
+      "explanation": "Ruptured AAA is a surgical emergency. EVAR is preferred when anatomically feasible and available.",
+      "tags": "aaa,rupture,evar"
+    },
+    {
+      "id": "EBIR-018",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "Which finding suggests a Type III endoleak?",
+      "options": [
+        "Flow from inferior mesenteric artery",
+        "Proximal attachment leak",
+        "Junctional separation or fabric tear of graft components",
+        "Graft porosity at implantation"
+      ],
+      "answer": "C",
+      "explanation": "Type III = structural graft failure (component separation IIIa, fabric tear IIIb). High pressure, needs repair.",
+      "tags": "endoleak,evar"
+    },
+    {
+      "id": "EBIR-019",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "The best initial imaging for suspected acute aortic dissection in a stable patient:",
+      "options": [
+        "Plain radiograph",
+        "CT angiography of chest/abdomen/pelvis",
+        "Ultrasound only",
+        "MRI as first test in unstable shock"
+      ],
+      "answer": "B",
+      "explanation": "CTA is rapid and widely available for diagnosis and planning. TEE useful if unstable/cannot move. MRI less acute.",
+      "tags": "dissection,cta"
+    },
+    {
+      "id": "EBIR-020",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "In Buerger's disease (thromboangiitis obliterans), the most important treatment is:",
+      "options": [
+        "Iliofemoral stenting",
+        "Complete smoking cessation",
+        "High-dose steroids only",
+        "Routine thrombolysis for all"
+      ],
+      "answer": "B",
+      "explanation": "Smoking cessation is essential. Disease affects small/medium distal vessels; endovascular options limited.",
+      "tags": "pad,buerger"
+    },
+    {
+      "id": "EBIR-021",
+      "domain": "C. Venous / PE / IVC",
+      "type": "mcq",
+      "stem": "Absolute contraindication to IVC filter placement is rare; a key consideration is:",
+      "options": [
+        "All DVT patients should get filters",
+        "No access route to vena cava / no appropriate location for deployment",
+        "Pregnancy",
+        "Age >60"
+      ],
+      "answer": "B",
+      "explanation": "Filters are for selected indications (e.g. acute VTE with contraindication to anticoagulation). Lack of access/suitable cava is a practical contraindication.",
+      "tags": "ivc,filter"
+    },
+    {
+      "id": "EBIR-022",
+      "domain": "C. Venous / PE / IVC",
+      "type": "mcq",
+      "stem": "In massive pulmonary embolism with shock, catheter-directed therapy may be considered when:",
+      "options": [
+        "Patient is stable with no RV strain",
+        "Systemic thrombolysis is contraindicated or has failed, and expertise is available",
+        "No PE is present",
+        "As first step in all low-risk PE"
+      ],
+      "answer": "B",
+      "explanation": "CDT/mechanical thrombectomy considered in high-risk or selected intermediate-high risk PE, especially when systemic lysis contraindicated/failed, per multidisciplinary decision.",
+      "tags": "pe,cdt"
+    },
+    {
+      "id": "EBIR-023",
+      "domain": "C. Venous / PE / IVC",
+      "type": "mcq",
+      "stem": "May-Thurner syndrome typically involves compression of:",
+      "options": [
+        "Right common iliac vein by right common iliac artery",
+        "Left common iliac vein by right common iliac artery",
+        "IVC by SMA",
+        "Portal vein by pancreas"
+      ],
+      "answer": "B",
+      "explanation": "Left CIV compressed between right CIA and lumbar spine; can cause left iliofemoral DVT.",
+      "tags": "may-thurner,dvt"
+    },
+    {
+      "id": "EBIR-024",
+      "domain": "C. Venous / PE / IVC",
+      "type": "mcq",
+      "stem": "A catheter-directed thrombolysis complication to monitor closely is:",
+      "options": [
+        "Major bleeding including intracranial hemorrhage",
+        "Hyperthyroidism",
+        "Hypoglycemia only",
+        "Hair loss"
+      ],
+      "answer": "A",
+      "explanation": "Thrombolytics increase bleeding risk; monitor for access-site, GI, retroperitoneal, and intracranial bleeding.",
+      "tags": "thrombolysis,bleeding"
+    },
+    {
+      "id": "EBIR-025",
+      "domain": "C. Venous / PE / IVC",
+      "type": "case",
+      "stem": "A 45-year-old woman with acute left iliofemoral DVT, severe leg swelling, no contraindication to lysis. Duplex confirms extensive clot. Best next step consideration?",
+      "options": [
+        "Bed rest only",
+        "Anticoagulation and consider early thrombus removal (CDT/pharmacomechanical) in selected symptomatic patients to reduce post-thrombotic syndrome risk",
+        "Immediate amputation",
+        "IVC filter only without anticoagulation"
+      ],
+      "answer": "B",
+      "explanation": "For acute iliofemoral DVT with severe symptoms, low bleeding risk, and good life expectancy, early thrombus removal may reduce PTS; anticoagulation remains foundational.",
+      "tags": "dvt,cdt,pts"
+    },
+    {
+      "id": "EBIR-026",
+      "domain": "C. Venous / PE / IVC",
+      "type": "mcq",
+      "stem": "Post-thrombotic syndrome is best prevented primarily by:",
+      "options": [
+        "Early appropriate anticoagulation and compression where indicated; selected early thrombus removal in iliofemoral DVT",
+        "Routine IVC filters for all DVT",
+        "Prolonged bed rest",
+        "Aspirin alone"
+      ],
+      "answer": "A",
+      "explanation": "Anticoagulation prevents propagation/recurrence; compression helps symptoms; selected CDT/PMT in iliofemoral DVT may reduce PTS.",
+      "tags": "pts,dvt"
+    },
+    {
+      "id": "EBIR-027",
+      "domain": "C. Venous / PE / IVC",
+      "type": "mcq",
+      "stem": "The preferred access for IVC filter placement when jugular/femoral access unavailable can include:",
+      "options": [
+        "Popliteal artery",
+        "Antecubital/brachial venous access (for compatible filters)",
+        "Subclavian artery",
+        "Portal vein"
+      ],
+      "answer": "B",
+      "explanation": "Alternative venous access (e.g., brachial) may be used depending on filter system and anatomy.",
+      "tags": "ivc,access"
+    },
+    {
+      "id": "EBIR-028",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "TIPS is most strongly indicated in:",
+      "options": [
+        "Asymptomatic esophageal varices",
+        "Refractory ascites or recurrent/refractory variceal bleeding despite standard therapy",
+        "Acute hepatitis A",
+        "HCC without portal hypertension"
+      ],
+      "answer": "B",
+      "explanation": "TIPS indications include refractory ascites and variceal bleeding refractory/failure of endoscopic+medical therapy; careful patient selection needed.",
+      "tags": "tips,portal_hypertension"
+    },
+    {
+      "id": "EBIR-029",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "A major contraindication/caution for TIPS is:",
+      "options": [
+        "Mild ascites responsive to diuretics",
+        "Severe uncontrolled hepatic encephalopathy or severe heart failure/pulmonary hypertension",
+        "Splenomegaly",
+        "Portal vein thrombosis in all cases (never possible)"
+      ],
+      "answer": "B",
+      "explanation": "Severe HE, severe cardiac dysfunction, uncontrolled infection, severe liver failure are important cautions/contraindications.",
+      "tags": "tips,encephalopathy"
+    },
+    {
+      "id": "EBIR-030",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "Post-TIPS hepatic encephalopathy is managed by:",
+      "options": [
+        "Increasing shunt diameter",
+        "Medical therapy (lactulose/rifaximin), evaluate for shunt reduction/occlusion if refractory",
+        "Ignoring symptoms",
+        "Immediate liver transplant in all"
+      ],
+      "answer": "B",
+      "explanation": "First-line medical management; refractory severe HE may need shunt revision/reduction or occlusion.",
+      "tags": "tips,he"
+    },
+    {
+      "id": "EBIR-031",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "BCLC stage guiding HCC treatment: TACE is commonly used for:",
+      "options": [
+        "Very early stage single <2 cm always best treated by TACE only",
+        "Intermediate stage (B) multinodular, preserved function, no vascular invasion/symptoms",
+        "Terminal stage only",
+        "Any stage without imaging"
+      ],
+      "answer": "B",
+      "explanation": "Intermediate (BCLC B) is classic TACE group; decisions individualized by tumor burden/liver function.",
+      "tags": "hcc,tace,bclc"
+    },
+    {
+      "id": "EBIR-032",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "Absolute ethanol is which type of embolic agent?",
+      "options": [
+        "Mechanical coil",
+        "Liquid sclerosant/embolic causing endothelial destruction",
+        "Particulate only",
+        "Detachable balloon"
+      ],
+      "answer": "B",
+      "explanation": "Ethanol is a liquid agent causing protein denaturation and vascular obliteration; requires careful use due to non-target risks.",
+      "tags": "embolization,ethanol"
+    },
+    {
+      "id": "EBIR-033",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "case",
+      "stem": "A 58-year-old cirrhotic with massive ascites refractory to diuretics and large-volume paracentesis. MELD 14, no severe HE, echo acceptable. Next IR option?",
+      "options": [
+        "Portal vein embolization",
+        "TIPS evaluation",
+        "Splenic artery embolization for ascites",
+        "Hepatic vein ablation"
+      ],
+      "answer": "B",
+      "explanation": "Refractory ascites is a standard TIPS indication in selected patients.",
+      "tags": "tips,ascites"
+    },
+    {
+      "id": "EBIR-034",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "Portal vein embolization (PVE) before major hepatectomy is done to:",
+      "options": [
+        "Treat HCC directly",
+        "Induce hypertrophy of future liver remnant",
+        "Occlude hepatic artery",
+        "Reduce ascites"
+      ],
+      "answer": "B",
+      "explanation": "PVE redirects portal flow to FLR to increase its volume/function before resection.",
+      "tags": "pve,liver"
+    },
+    {
+      "id": "EBIR-035",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "In biliary obstruction with cholangitis and sepsis, the urgent IR step is:",
+      "options": [
+        "Elective ERCP next month",
+        "Percutaneous biliary drainage (or urgent decompression route as appropriate) with antibiotics and resuscitation",
+        "Hepatic artery embolization",
+        "No drainage"
+      ],
+      "answer": "B",
+      "explanation": "Septic cholangitis needs urgent biliary decompression plus antibiotics/support.",
+      "tags": "biliary,ptbd,sepsis"
+    },
+    {
+      "id": "EBIR-036",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "A common complication after percutaneous transhepatic biliary drainage is:",
+      "options": [
+        "Sepsis/hemobilia/bile leak",
+        "Stroke",
+        "Pulmonary embolism only",
+        "Appendicitis"
+      ],
+      "answer": "A",
+      "explanation": "PTBD complications include bleeding/hemobilia, infection, bile leak, catheter dislodgement, pneumothorax (high puncture).",
+      "tags": "ptbd,complication"
+    },
+    {
+      "id": "EBIR-037",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "BRTO is primarily used for:",
+      "options": [
+        "Hepatic artery stenosis",
+        "Gastric varices with splenorenal shunt",
+        "Budd-Chiari syndrome first-line always",
+        "Aortic aneurysm"
+      ],
+      "answer": "B",
+      "explanation": "Balloon-occluded retrograde transvenous obliteration treats gastric varices via gastrorenal shunt.",
+      "tags": "brto,varices"
+    },
+    {
+      "id": "EBIR-038",
+      "domain": "E. Genitourinary",
+      "type": "mcq",
+      "stem": "In obstructive pyonephrosis with sepsis, best immediate management is:",
+      "options": [
+        "Oral antibiotics only",
+        "Urgent urinary decompression (PCN or ureteric stent) plus IV antibiotics and resuscitation",
+        "Elective nephrectomy first",
+        "CT in 1 week"
+      ],
+      "answer": "B",
+      "explanation": "Infected obstructed system requires urgent drainage.",
+      "tags": "pcn,sepsis"
+    },
+    {
+      "id": "EBIR-039",
+      "domain": "E. Genitourinary",
+      "type": "mcq",
+      "stem": "A contraindication/caution to percutaneous nephrostomy is:",
+      "options": [
+        "Uncorrected severe coagulopathy (relative, correct if possible)",
+        "Hydronephrosis",
+        "Pyonephrosis",
+        "Urinary leak"
+      ],
+      "answer": "A",
+      "explanation": "Coagulopathy should be corrected when feasible; in life-threatening sepsis, proceed with caution/best correction possible.",
+      "tags": "pcn,coagulopathy"
+    },
+    {
+      "id": "EBIR-040",
+      "domain": "E. Genitourinary",
+      "type": "mcq",
+      "stem": "Post-biopsy renal hemorrhage with pseudoaneurysm and hematuria is best managed by:",
+      "options": [
+        "Observation in all cases",
+        "Selective renal artery embolization",
+        "Immediate nephrectomy in all",
+        "Diuretics only"
+      ],
+      "answer": "B",
+      "explanation": "Superselective embolization preserves renal parenchyma and controls bleeding.",
+      "tags": "renal,embolization,pseudoaneurysm"
+    },
+    {
+      "id": "EBIR-041",
+      "domain": "E. Genitourinary",
+      "type": "mcq",
+      "stem": "Adrenal venous sampling is used primarily for:",
+      "options": [
+        "Diagnosing adrenal myelolipoma",
+        "Lateralizing aldosterone-producing adenoma in primary aldosteronism",
+        "Treating pheochromocytoma",
+        "Renal artery stenosis"
+      ],
+      "answer": "B",
+      "explanation": "AVS distinguishes unilateral vs bilateral aldosterone excess to guide surgery.",
+      "tags": "adrenal,avs"
+    },
+    {
+      "id": "EBIR-042",
+      "domain": "E. Genitourinary",
+      "type": "case",
+      "stem": "A 60-year-old man with solitary 3 cm renal cell carcinoma, poor surgical candidate. Best percutaneous option?",
+      "options": [
+        "TACE only",
+        "Thermal ablation (cryoablation or RFA/MWA) depending on location/adjacency",
+        "Portal vein embolization",
+        "Uterine artery embolization"
+      ],
+      "answer": "B",
+      "explanation": "Small renal tumors can be treated with ablation in selected patients; cryo/RFA/MWA choice depends on size/location.",
+      "tags": "renal,ablation,rcc"
+    },
+    {
+      "id": "EBIR-043",
+      "domain": "F. GI / Non-vascular",
+      "type": "mcq",
+      "stem": "In acute lower GI bleeding with unstable patient, after resuscitation the next step often is:",
+      "options": [
+        "Colonoscopy in all unstable patients immediately without localization",
+        "CTA to localize bleeding, then catheter angiography/embolization if appropriate",
+        "Barium enema",
+        "Discharge"
+      ],
+      "answer": "B",
+      "explanation": "CTA is fast for localization in active bleeding; enables targeted embolization.",
+      "tags": "gi_bleed,cta,embolization"
+    },
+    {
+      "id": "EBIR-044",
+      "domain": "F. GI / Non-vascular",
+      "type": "mcq",
+      "stem": "Preferred embolization strategy in GI bleeding is:",
+      "options": [
+        "Proximal main trunk occlusion always",
+        "Superselective embolization of bleeding vessel/pseudoaneurysm as distal as safe",
+        "No embolization ever",
+        "Only surgical ligation"
+      ],
+      "answer": "B",
+      "explanation": "Superselective approach controls bleed while minimizing ischemia.",
+      "tags": "gi_bleed,embolization"
+    },
+    {
+      "id": "EBIR-045",
+      "domain": "F. GI / Non-vascular",
+      "type": "mcq",
+      "stem": "Percutaneous gastrostomy is relatively contraindicated in:",
+      "options": [
+        "Need for long-term enteral feeding",
+        "Uncorrectable coagulopathy, lack of safe access window, or massive ascites (relative)",
+        "Stroke with dysphagia",
+        "Head and neck cancer"
+      ],
+      "answer": "B",
+      "explanation": "Assess coagulation, anatomy, ascites, interposed organs, prior surgery.",
+      "tags": "gastrostomy,contraindication"
+    },
+    {
+      "id": "EBIR-046",
+      "domain": "F. GI / Non-vascular",
+      "type": "mcq",
+      "stem": "A cholecystostomy tube in acute calculous cholecystitis is typically removed after:",
+      "options": [
+        "6 hours",
+        "Tract maturation and clinical resolution, with cystic duct patency assessed; timing individualized (often after 4-6 weeks)",
+        "Never",
+        "Only after liver transplant"
+      ],
+      "answer": "B",
+      "explanation": "Need tract maturation and ensure biliary outflow; remove after clinical improvement and appropriate interval.",
+      "tags": "cholecystostomy,biliary"
+    },
+    {
+      "id": "EBIR-047",
+      "domain": "F. GI / Non-vascular",
+      "type": "case",
+      "stem": "A 70-year-old with acute colonic diverticular bleeding, CTA shows active extravasation in sigmoid branch. Hemodynamically unstable despite resuscitation. Best IR action?",
+      "options": [
+        "Wait 48 hours",
+        "Superselective microcatheter embolization of bleeding branch",
+        "Empiric proximal IMA occlusion",
+        "Blind coil main SMA"
+      ],
+      "answer": "B",
+      "explanation": "Targeted embolization after CTA localization is appropriate in active bleeding.",
+      "tags": "gi_bleed,embolization"
+    },
+    {
+      "id": "EBIR-048",
+      "domain": "G. Interventional Oncology",
+      "type": "mcq",
+      "stem": "Transarterial radioembolization (TARE/Y-90) differs from TACE mainly because:",
+      "options": [
+        "Y-90 is primarily embolic, not radiation-based",
+        "Y-90 delivers high-dose beta radiation via microspheres with usually less macroembolic ischemia",
+        "TACE uses radioactive glass only",
+        "Y-90 is never used in HCC"
+      ],
+      "answer": "B",
+      "explanation": "TARE is microembolic/radiation therapy; TACE combines embolization + drug effect (cTACE/DEB-TACE).",
+      "tags": "y90,tare,tace"
+    },
+    {
+      "id": "EBIR-049",
+      "domain": "G. Interventional Oncology",
+      "type": "mcq",
+      "stem": "Pre-Y90 planning angiography and Tc-99m MAA scan are performed to:",
+      "options": [
+        "Treat the tumor directly",
+        "Assess arterial anatomy, lung shunt fraction, and risk of non-target GI deposition",
+        "Replace CT",
+        "Measure creatinine only"
+      ],
+      "answer": "B",
+      "explanation": "MAA mapping evaluates lung shunt and extrahepatic flow; may require coil/plug embolization of risky branches.",
+      "tags": "y90,maa"
+    },
+    {
+      "id": "EBIR-050",
+      "domain": "G. Interventional Oncology",
+      "type": "mcq",
+      "stem": "A lung shunt fraction that is too high in Y-90 planning risks:",
+      "options": [
+        "Radiation pneumonitis",
+        "Renal failure only",
+        "Deep vein thrombosis",
+        "Stroke in all cases"
+      ],
+      "answer": "A",
+      "explanation": "Excessive lung dose can cause radiation pneumonitis; dosing may be reduced or contraindicated.",
+      "tags": "y90,lung_shunt"
+    },
+    {
+      "id": "EBIR-051",
+      "domain": "G. Interventional Oncology",
+      "type": "mcq",
+      "stem": "Thermal ablation of liver tumors is most effective for:",
+      "options": [
+        "Very large infiltrative tumors >10 cm as sole therapy",
+        "Small lesions (generally <=3 cm, selected up to 5 cm) with favorable location",
+        "Diffuse portal vein tumor thrombus only",
+        "Patients with uncorrectable coagulopathy and sepsis"
+      ],
+      "answer": "B",
+      "explanation": "Ablation works best for small tumors; size/location/proximity to vessels/bile ducts matter.",
+      "tags": "ablation,hcc,liver"
+    },
+    {
+      "id": "EBIR-052",
+      "domain": "G. Interventional Oncology",
+      "type": "mcq",
+      "stem": "The heat-sink effect in ablation refers to:",
+      "options": [
+        "Improved ablation near vessels",
+        "Reduced ablation efficacy near large vessels due to blood flow carrying heat away",
+        "Overheating of adjacent bowel",
+        "Coil migration"
+      ],
+      "answer": "B",
+      "explanation": "Perfusion-mediated cooling near large vessels can limit ablation zone.",
+      "tags": "ablation,heat_sink"
+    },
+    {
+      "id": "EBIR-053",
+      "domain": "G. Interventional Oncology",
+      "type": "case",
+      "stem": "A 65-year-old with colorectal liver metastasis, single 2.2 cm lesion between middle and right hepatic vein, not surgical candidate. Best local therapy?",
+      "options": [
+        "Systemic therapy only with no local option",
+        "Percutaneous ablation (MWA/cryo) with planning to protect vessels and achieve margin",
+        "TIPS",
+        "Biliary stent only"
+      ],
+      "answer": "B",
+      "explanation": "Small metastasis suitable for ablation; perivascular location may benefit from MWA or IRE considerations depending on expertise.",
+      "tags": "ablation,crlm"
+    },
+    {
+      "id": "EBIR-054",
+      "domain": "H. Neurointervention / Stroke",
+      "type": "mcq",
+      "stem": "In acute ischemic stroke due to large vessel occlusion, mechanical thrombectomy is indicated in eligible patients within:",
+      "options": [
+        "Only 1 hour",
+        "Up to 6 hours routinely, and selected patients up to 24 hours based on imaging criteria",
+        "Only after 72 hours",
+        "Never"
+      ],
+      "answer": "B",
+      "explanation": "Guidelines support thrombectomy within 6h and in selected patients up to 24h (DAWN/DEFUSE-3 criteria).",
+      "tags": "stroke,thrombectomy"
+    },
+    {
+      "id": "EBIR-055",
+      "domain": "H. Neurointervention / Stroke",
+      "type": "mcq",
+      "stem": "The key imaging for late-window thrombectomy selection is:",
+      "options": [
+        "Chest X-ray",
+        "CT/MR perfusion or MRI DWI-FLAIR mismatch showing salvageable tissue/small core",
+        "Plain skull X-ray",
+        "Ultrasound carotid only"
+      ],
+      "answer": "B",
+      "explanation": "Perfusion/mismatch identifies patients benefiting in extended window.",
+      "tags": "stroke,perfusion"
+    },
+    {
+      "id": "EBIR-056",
+      "domain": "H. Neurointervention / Stroke",
+      "type": "mcq",
+      "stem": "A ruptured intracranial aneurysm presenting as SAH is most urgently managed by:",
+      "options": [
+        "Outpatient follow-up",
+        "Securing aneurysm (endovascular coiling or clipping) and neurocritical care",
+        "Aspirin monotherapy",
+        "Carotid stenting only"
+      ],
+      "answer": "B",
+      "explanation": "Prevent rebleeding by securing aneurysm early; manage vasospasm/hydrocephalus.",
+      "tags": "aneurysm,sah"
+    },
+    {
+      "id": "EBIR-057",
+      "domain": "H. Neurointervention / Stroke",
+      "type": "mcq",
+      "stem": "Vasospasm after SAH may be treated endovascularly with:",
+      "options": [
+        "IV fluids only, never endovascular",
+        "Intra-arterial vasodilators and/or balloon angioplasty in refractory cases",
+        "TACE",
+        "Y-90"
+      ],
+      "answer": "B",
+      "explanation": "Medical therapy first (nimodipine, euvolemia); endovascular rescue for refractory symptomatic vasospasm.",
+      "tags": "sah,vasospasm"
+    },
+    {
+      "id": "EBIR-058",
+      "domain": "I. MSK / Lymphatic / Misc",
+      "type": "mcq",
+      "stem": "Vertebroplasty/kyphoplasty is indicated for painful vertebral compression fracture when:",
+      "options": [
+        "Pain is mild and improving with 1 day of rest",
+        "Severe focal pain correlates with imaging, refractory to conservative management, no contraindication",
+        "Any back pain regardless of imaging",
+        "Active systemic infection at site"
+      ],
+      "answer": "B",
+      "explanation": "Indicated for painful osteoporotic/malignant fractures with concordant imaging after appropriate evaluation; infection is a concern.",
+      "tags": "vertebroplasty,msk"
+    },
+    {
+      "id": "EBIR-059",
+      "domain": "I. MSK / Lymphatic / Misc",
+      "type": "mcq",
+      "stem": "Cement leakage into spinal canal during vertebroplasty is best prevented by:",
+      "options": [
+        "High-pressure injection without imaging",
+        "Careful fluoroscopic/CT guidance, appropriate cement viscosity/timing, stop if leak seen",
+        "Using water instead of cement",
+        "No image guidance"
+      ],
+      "answer": "B",
+      "explanation": "Technique, viscosity, imaging monitoring, and needle position reduce leakage risk.",
+      "tags": "vertebroplasty,complication"
+    },
+    {
+      "id": "EBIR-060",
+      "domain": "I. MSK / Lymphatic / Misc",
+      "type": "mcq",
+      "stem": "Prostatic artery embolization (PAE) is primarily used for:",
+      "options": [
+        "Prostate cancer cure",
+        "Lower urinary tract symptoms due to benign prostatic hyperplasia in selected patients",
+        "Renal stones",
+        "Bladder tumor ablation"
+      ],
+      "answer": "B",
+      "explanation": "PAE treats LUTS from BPH; not a cancer treatment.",
+      "tags": "pae,bph"
+    },
+    {
+      "id": "EBIR-061",
+      "domain": "I. MSK / Lymphatic / Misc",
+      "type": "mcq",
+      "stem": "Thoracic duct embolization is used for:",
+      "options": [
+        "Chylothorax / chylous leak",
+        "Portal hypertension",
+        "Acute stroke",
+        "Biliary obstruction"
+      ],
+      "answer": "B",
+      "explanation": "Lymphatic intervention for chylous leaks; involves lymphangiography and duct cannulation/embolization.",
+      "tags": "lymphatic,chylothorax"
+    },
+    {
+      "id": "EBIR-062",
+      "domain": "I. MSK / Lymphatic / Misc",
+      "type": "mcq",
+      "stem": "In percutaneous abscess drainage, the key principle is:",
+      "options": [
+        "Always use largest catheter regardless of viscosity",
+        "Choose safe access route, appropriate catheter size, secure drainage, and monitor output/clinical response",
+        "Remove catheter immediately after placement",
+        "No imaging needed"
+      ],
+      "answer": "B",
+      "explanation": "Safe route avoiding bowel/vessels, proper catheter, fixation, and follow-up are essential.",
+      "tags": "drainage,abscess"
+    },
+    {
+      "id": "EBIR-063",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "Which needle gauge is generally larger bore?",
+      "options": [
+        "18G",
+        "22G",
+        "25G",
+        "27G"
+      ],
+      "answer": "A",
+      "explanation": "Lower gauge number = larger diameter. 18G is larger than 22G.",
+      "tags": "needles,basics"
+    },
+    {
+      "id": "EBIR-064",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "Seldinger technique refers to:",
+      "options": [
+        "Direct surgical cutdown only",
+        "Catheter access over a guidewire after needle puncture",
+        "Ultrasound-only biopsy",
+        "Transnasal access only"
+      ],
+      "answer": "B",
+      "explanation": "Classic Seldinger: needle in, wire through, needle out, catheter/sheath over wire.",
+      "tags": "access,seldinger"
+    },
+    {
+      "id": "EBIR-065",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "Heparin anticoagulation is monitored intra-procedurally using:",
+      "options": [
+        "INR only",
+        "ACT (activated clotting time)",
+        "HbA1c",
+        "Platelet count only"
+      ],
+      "answer": "B",
+      "explanation": "ACT is used for real-time heparin effect during vascular procedures.",
+      "tags": "heparin,act"
+    },
+    {
+      "id": "EBIR-066",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "Fresh frozen plasma is most appropriate to:",
+      "options": [
+        "Treat thrombocytopenia",
+        "Replace coagulation factors in selected coagulopathy/bleeding",
+        "Reverse heparin directly",
+        "Treat anemia"
+      ],
+      "answer": "B",
+      "explanation": "FFP provides clotting factors. Platelets for thrombocytopenia; protamine reverses heparin.",
+      "tags": "transfusion,coagulation"
+    },
+    {
+      "id": "EBIR-067",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "The reversal agent for heparin is:",
+      "options": [
+        "Vitamin K",
+        "Protamine sulfate",
+        "Idarucizumab",
+        "Andexanet alfa"
+      ],
+      "answer": "B",
+      "explanation": "Protamine reverses unfractionated heparin (partial for LMWH).",
+      "tags": "heparin,reversal"
+    },
+    {
+      "id": "EBIR-068",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "A type II endoleak management is usually:",
+      "options": [
+        "Immediate open conversion in all cases",
+        "Observation if sac stable; intervention if sac enlarges/persistent symptomatic",
+        "Always urgent surgery",
+        "No follow-up needed"
+      ],
+      "answer": "B",
+      "explanation": "Type II often managed conservatively; treat if sac expansion or persistent symptomatic leak.",
+      "tags": "endoleak,evar"
+    },
+    {
+      "id": "EBIR-069",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "Subclavian steal syndrome presents with:",
+      "options": [
+        "Leg claudication",
+        "Posterior circulation symptoms with arm exertion due to proximal subclavian stenosis",
+        "Renal failure",
+        "Portal hypertension"
+      ],
+      "answer": "B",
+      "explanation": "Proximal subclavian stenosis causes retrograde vertebral flow during arm exertion.",
+      "tags": "subclavian,steal"
+    },
+    {
+      "id": "EBIR-070",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "Carotid artery stenting is considered in symptomatic stenosis when:",
+      "options": [
+        "Stenosis is 10%",
+        "High-grade stenosis in selected patients, especially high surgical risk; follow guideline criteria",
+        "Asymptomatic complete occlusion always",
+        "No stenosis"
+      ],
+      "answer": "B",
+      "explanation": "CAS vs CEA depends on stenosis severity, symptoms, anatomy, and surgical risk.",
+      "tags": "carotid,stent"
+    },
+    {
+      "id": "EBIR-071",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "Acute mesenteric ischemia from embolus most commonly lodges in:",
+      "options": [
+        "Proximal SMA",
+        "Distal IMA only",
+        "Splenic vein",
+        "Portal vein"
+      ],
+      "answer": "A",
+      "explanation": "SMA emboli often lodge distal to middle colic origin; abrupt onset severe pain.",
+      "tags": "sma,mesenteric"
+    },
+    {
+      "id": "EBIR-072",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "Median arcuate ligament syndrome affects the:",
+      "options": [
+        "Renal artery",
+        "Celiac artery",
+        "Popliteal artery",
+        "IVC"
+      ],
+      "answer": "B",
+      "explanation": "Extrinsic compression of celiac trunk by median arcuate ligament.",
+      "tags": "celiac,mals"
+    },
+    {
+      "id": "EBIR-073",
+      "domain": "C. Venous / PE / IVC",
+      "type": "mcq",
+      "stem": "DVT prophylaxis in hospitalized patients includes:",
+      "options": [
+        "No mobilization",
+        "Risk assessment, mobilization, mechanical prophylaxis, and pharmacologic prophylaxis when appropriate",
+        "Routine IVC filter for all",
+        "High-dose tPA"
+      ],
+      "answer": "B",
+      "explanation": "VTE prophylaxis is risk-stratified.",
+      "tags": "dvt,prophylaxis"
+    },
+    {
+      "id": "EBIR-074",
+      "domain": "C. Venous / PE / IVC",
+      "type": "mcq",
+      "stem": "Phlegmasia cerulea dolens is:",
+      "options": [
+        "Mild superficial thrombophlebitis",
+        "Massive iliofemoral DVT causing severe venous congestion, limb ischemia, cyanosis",
+        "Portal vein thrombosis",
+        "Upper limb lymphedema only"
+      ],
+      "answer": "B",
+      "explanation": "Limb-threatening massive DVT requiring urgent anticoagulation and consideration of thrombus removal.",
+      "tags": "dvt,phlegmasia"
+    },
+    {
+      "id": "EBIR-075",
+      "domain": "C. Venous / PE / IVC",
+      "type": "mcq",
+      "stem": "IVC filter retrieval should be planned:",
+      "options": [
+        "Never",
+        "As soon as protection no longer needed and anticoagulation feasible",
+        "After 20 years only",
+        "Only if infected always"
+      ],
+      "answer": "B",
+      "explanation": "Retrievable filters should be removed when no longer indicated to reduce long-term complications.",
+      "tags": "ivc,filter"
+    },
+    {
+      "id": "EBIR-076",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "Child-Pugh score includes all EXCEPT:",
+      "options": [
+        "Bilirubin",
+        "Albumin",
+        "INR",
+        "Serum creatinine"
+      ],
+      "answer": "D",
+      "explanation": "Child-Pugh uses bilirubin, albumin, INR, ascites, encephalopathy. Creatinine is in MELD.",
+      "tags": "scores,childpugh"
+    },
+    {
+      "id": "EBIR-077",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "MELD score components include:",
+      "options": [
+        "Bilirubin, INR, creatinine (and sodium in MELD-Na)",
+        "ALT only",
+        "Platelets only",
+        "Hemoglobin only"
+      ],
+      "answer": "A",
+      "explanation": "MELD uses bilirubin, creatinine, INR; MELD-Na adds sodium.",
+      "tags": "scores,meld"
+    },
+    {
+      "id": "EBIR-078",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "Hepatic encephalopathy after TIPS is related to:",
+      "options": [
+        "Reduced portal shunting",
+        "Portosystemic shunting of ammonia/toxins",
+        "Improved liver function always",
+        "Biliary obstruction"
+      ],
+      "answer": "B",
+      "explanation": "Shunting bypasses hepatic detoxification; treat medically, consider shunt reduction if refractory.",
+      "tags": "tips,encephalopathy"
+    },
+    {
+      "id": "EBIR-079",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "Contraindication to percutaneous liver biopsy is most concerning when:",
+      "options": [
+        "Mildly elevated ALT",
+        "Uncorrectable coagulopathy / inaccessible target / uncooperative patient without safe plan",
+        "Fatty liver",
+        "Age 40"
+      ],
+      "answer": "B",
+      "explanation": "Bleeding risk must be managed; consider transjugular biopsy if coagulopathy/ascites.",
+      "tags": "biopsy,liver"
+    },
+    {
+      "id": "EBIR-080",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "Transjugular liver biopsy advantage is:",
+      "options": [
+        "No venous access needed",
+        "Can measure hepatic venous pressures and safer in coagulopathy/ascites",
+        "Always better tissue than percutaneous",
+        "No radiation"
+      ],
+      "answer": "B",
+      "explanation": "TJLB allows pressure measurements and biopsy via hepatic vein.",
+      "tags": "tjlb,liver"
+    },
+    {
+      "id": "EBIR-081",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "Budd-Chiari syndrome is:",
+      "options": [
+        "Portal vein thrombosis only",
+        "Hepatic venous outflow obstruction",
+        "Splenic artery aneurysm",
+        "Gallstone ileus"
+      ],
+      "answer": "B",
+      "explanation": "Outflow obstruction (hepatic veins/IVC) causing congestion, ascites, hepatomegaly.",
+      "tags": "buddchiari,liver"
+    },
+    {
+      "id": "EBIR-082",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "In acute cholecystitis unfit for surgery, percutaneous cholecystostomy:",
+      "options": [
+        "Is contraindicated",
+        "Can be a temporizing/definitive drainage option in selected patients",
+        "Requires ERCP always",
+        "Is same as PTC"
+      ],
+      "answer": "B",
+      "explanation": "PC cholecystostomy drains gallbladder in high-risk patients.",
+      "tags": "cholecystostomy"
+    },
+    {
+      "id": "EBIR-083",
+      "domain": "E. Genitourinary",
+      "type": "mcq",
+      "stem": "Varicocele embolization target veins are:",
+      "options": [
+        "Renal arteries",
+        "Internal spermatic (gonadal) veins and collaterals",
+        "IVC only",
+        "Ureteral veins"
+      ],
+      "answer": "B",
+      "explanation": "Embolize gonadal vein to treat refluxing varicocele.",
+      "tags": "varicocele,embolization"
+    },
+    {
+      "id": "EBIR-084",
+      "domain": "E. Genitourinary",
+      "type": "mcq",
+      "stem": "Uterine artery embolization is commonly used for:",
+      "options": [
+        "Ectopic pregnancy in fallopian tube only",
+        "Symptomatic fibroids and selected postpartum/gynecologic bleeding",
+        "Ovarian cancer cure",
+        "Cervical stenosis"
+      ],
+      "answer": "B",
+      "explanation": "UAE treats fibroids/adenomyosis symptoms and can control bleeding.",
+      "tags": "uae,fibroid"
+    },
+    {
+      "id": "EBIR-085",
+      "domain": "E. Genitourinary",
+      "type": "mcq",
+      "stem": "Post-UAE syndrome includes:",
+      "options": [
+        "Pain, fever, nausea in early post-procedure period",
+        "Immediate fertility increase in all",
+        "No symptoms ever",
+        "Stroke"
+      ],
+      "answer": "A",
+      "explanation": "Expected post-embolization symptoms; must distinguish from infection.",
+      "tags": "uae,postembolization"
+    },
+    {
+      "id": "EBIR-086",
+      "domain": "E. Genitourinary",
+      "type": "mcq",
+      "stem": "In high-flow priapism (post-trauma), IR treatment may be:",
+      "options": [
+        "Observation only always",
+        "Superselective embolization of cavernosal artery fistula",
+        "Systemic heparin",
+        "UAE"
+      ],
+      "answer": "B",
+      "explanation": "High-flow priapism often due to AV fistula; superselective embolization preserves erectile function.",
+      "tags": "priapism,embolization"
+    },
+    {
+      "id": "EBIR-087",
+      "domain": "F. GI / Non-vascular",
+      "type": "mcq",
+      "stem": "Esophageal stent migration risk is higher in:",
+      "options": [
+        "Tight malignant stricture",
+        "Benign strictures or distal esophageal placement across GEJ",
+        "Complete obstruction never stented",
+        "No stent used"
+      ],
+      "answer": "B",
+      "explanation": "Benign strictures and GEJ stents have higher migration risk.",
+      "tags": "stent,esophagus"
+    },
+    {
+      "id": "EBIR-088",
+      "domain": "F. GI / Non-vascular",
+      "type": "mcq",
+      "stem": "Enteral feeding tube preferred when stomach is unusable but small bowel works:",
+      "options": [
+        "Gastrostomy",
+        "Gastrojejunostomy or jejunostomy",
+        "Colostomy",
+        "Nephrostomy"
+      ],
+      "answer": "B",
+      "explanation": "Post-pyloric feeding for gastroparesis/aspiration risk/gastric outlet issues.",
+      "tags": "feeding,jejunostomy"
+    },
+    {
+      "id": "EBIR-089",
+      "domain": "G. Interventional Oncology",
+      "type": "mcq",
+      "stem": "Drug-eluting bead TACE (DEB-TACE) aims to:",
+      "options": [
+        "Deliver no chemotherapy",
+        "Provide sustained local drug delivery with embolization",
+        "Replace all surgery",
+        "Increase systemic toxicity maximally"
+      ],
+      "answer": "B",
+      "explanation": "DEBs load and elute chemotherapy locally.",
+      "tags": "tace,debtace"
+    },
+    {
+      "id": "EBIR-090",
+      "domain": "G. Interventional Oncology",
+      "type": "mcq",
+      "stem": "Absolute contraindication to TACE is generally:",
+      "options": [
+        "Child-Pugh A",
+        "Decompensated liver failure, uncorrectable coagulopathy, main portal vein thrombosis without collateral (relative/depends), refractory sepsis",
+        "Single small HCC",
+        "Good performance status"
+      ],
+      "answer": "B",
+      "explanation": "Poor liver function, severe PVT without collaterals, uncontrolled sepsis are major contraindications.",
+      "tags": "tace,contraindication"
+    },
+    {
+      "id": "EBIR-091",
+      "domain": "G. Interventional Oncology",
+      "type": "mcq",
+      "stem": "RECIST evaluates tumor response by:",
+      "options": [
+        "Clinical pain only",
+        "Change in size of target lesions (and non-target/progression)",
+        "PET SUV only always",
+        "Serum creatinine"
+      ],
+      "answer": "B",
+      "explanation": "RECIST uses anatomic size criteria; mRECIST used for HCC arterial enhancement.",
+      "tags": "recist,oncology"
+    },
+    {
+      "id": "EBIR-092",
+      "domain": "G. Interventional Oncology",
+      "type": "mcq",
+      "stem": "mRECIST for HCC measures:",
+      "options": [
+        "Total lesion diameter including necrosis only",
+        "Viable enhancing tumor (arterial phase enhancement)",
+        "Calcification only",
+        "Cystic component"
+      ],
+      "answer": "B",
+      "explanation": "mRECIST assesses viable enhancing portion in HCC.",
+      "tags": "mrecist,hcc"
+    },
+    {
+      "id": "EBIR-093",
+      "domain": "H. Neurointervention / Stroke",
+      "type": "mcq",
+      "stem": "ASPECTS score is used in:",
+      "options": [
+        "Liver disease",
+        "Early ischemic changes on CT head in MCA stroke",
+        "Aortic dissection",
+        "DVT"
+      ],
+      "answer": "B",
+      "explanation": "ASPECTS quantifies early ischemic changes to guide thrombectomy decisions.",
+      "tags": "stroke,aspects"
+    },
+    {
+      "id": "EBIR-094",
+      "domain": "H. Neurointervention / Stroke",
+      "type": "mcq",
+      "stem": "Carotid-cavernous fistula classic signs include:",
+      "options": [
+        "Leg swelling",
+        "Pulsatile exophthalmos, chemosis, bruit",
+        "Jaundice",
+        "Hematuria"
+      ],
+      "answer": "B",
+      "explanation": "Arterialized cavernous sinus causes ocular/orbital venous congestion signs.",
+      "tags": "ccf,neuro"
+    },
+    {
+      "id": "EBIR-095",
+      "domain": "H. Neurointervention / Stroke",
+      "type": "mcq",
+      "stem": "In subarachnoid hemorrhage, nimodipine is used to:",
+      "options": [
+        "Cause vasospasm",
+        "Reduce risk of poor outcome related to vasospasm/delayed cerebral ischemia",
+        "Dissolve aneurysm",
+        "Replace coiling"
+      ],
+      "answer": "B",
+      "explanation": "Nimodipine improves outcomes in aneurysmal SAH.",
+      "tags": "sah,nimodipine"
+    },
+    {
+      "id": "EBIR-096",
+      "domain": "I. MSK / Lymphatic / Misc",
+      "type": "mcq",
+      "stem": "Osteoid osteoma classic IR treatment:",
+      "options": [
+        "Systemic chemo only",
+        "CT-guided radiofrequency ablation",
+        "TACE",
+        "Portal stent"
+      ],
+      "answer": "B",
+      "explanation": "RFA is highly effective for osteoid osteoma nidus.",
+      "tags": "osteoid_osteoma,rfa"
+    },
+    {
+      "id": "EBIR-097",
+      "domain": "I. MSK / Lymphatic / Misc",
+      "type": "mcq",
+      "stem": "Percutaneous biopsy needle track seeding is a concern especially in:",
+      "options": [
+        "All biopsies equally",
+        "Selected tumors (e.g., hepatocellular carcinoma, some sarcomas) depending on context",
+        "Bone marrow biopsy never",
+        "No tumor ever"
+      ],
+      "answer": "B",
+      "explanation": "Risk is tumor-dependent; use coaxial technique and appropriate planning.",
+      "tags": "biopsy,oncology"
+    },
+    {
+      "id": "EBIR-098",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "A patient with GFR 25 mL/min needs contrast CTA. Best prevention strategy:",
+      "options": [
+        "No hydration",
+        "Assess risk/alternatives, use lowest contrast volume, IV isotonic hydration per protocol, hold nephrotoxins",
+        "Give high-osmolar contrast",
+        "Double contrast dose"
+      ],
+      "answer": "B",
+      "explanation": "Risk stratification + hydration + minimal contrast volume.",
+      "tags": "contrast,ckd"
+    },
+    {
+      "id": "EBIR-099",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "Blue toe syndrome after vascular procedure suggests:",
+      "options": [
+        "Venous thrombosis",
+        "Atheroembolism/microembolism",
+        "Lymphedema",
+        "Cellulitis only"
+      ],
+      "answer": "B",
+      "explanation": "Cholesterol or thrombotic microemboli to distal digits.",
+      "tags": "embolism,blue_toe"
+    },
+    {
+      "id": "EBIR-100",
+      "domain": "C. Venous / PE / IVC",
+      "type": "mcq",
+      "stem": "Catheter-directed thrombolysis for DVT most benefits:",
+      "options": [
+        "Asymptomatic distal calf DVT in all",
+        "Selected acute iliofemoral DVT with severe symptoms, low bleeding risk",
+        "Chronic occlusion >1 year always",
+        "Superficial phlebitis only"
+      ],
+      "answer": "B",
+      "explanation": "Iliofemoral acute symptomatic DVT selected for CDT/PMT.",
+      "tags": "dvt,cdt"
+    },
+    {
+      "id": "EBIR-101",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "In portal hypertension, splenorenal shunt may cause:",
+      "options": [
+        "Reduced varices only with no effect",
+        "Hepatic encephalopathy or diversion affecting portal flow",
+        "Aortic dissection",
+        "Renal artery stenosis"
+      ],
+      "answer": "B",
+      "explanation": "Large spontaneous shunts can worsen HE and steal portal flow.",
+      "tags": "portal_hypertension,shunt"
+    },
+    {
+      "id": "EBIR-102",
+      "domain": "G. Interventional Oncology",
+      "type": "mcq",
+      "stem": "Irreversible electroporation (IRE) is useful near:",
+      "options": [
+        "No structures",
+        "Heat-sensitive structures (vessels/bile ducts) where thermal ablation risk is high",
+        "Only skin lesions",
+        "Bone only"
+      ],
+      "answer": "B",
+      "explanation": "IRE is non-thermal and may preserve connective tissue architecture near critical structures.",
+      "tags": "ire,ablation"
+    },
+    {
+      "id": "EBIR-103",
+      "domain": "F. GI / Non-vascular",
+      "type": "mcq",
+      "stem": "Pancreatic fluid collection drainage route can be:",
+      "options": [
+        "Endoscopic, percutaneous, or surgical depending on anatomy/timing",
+        "Only open surgery",
+        "Only antibiotics always",
+        "No drainage options"
+      ],
+      "answer": "A",
+      "explanation": "Approach depends on location, maturity, symptoms, infection, and local expertise.",
+      "tags": "pancreas,drainage"
+    },
+    {
+      "id": "EBIR-104",
+      "domain": "H. Neurointervention / Stroke",
+      "type": "mcq",
+      "stem": "For acute basilar artery occlusion, thrombectomy:",
+      "options": [
+        "Has no role",
+        "May be considered in selected patients even in extended windows based on evidence and imaging",
+        "Is contraindicated always",
+        "Only for anterior circulation"
+      ],
+      "answer": "B",
+      "explanation": "BAOC trials support thrombectomy in selected patients.",
+      "tags": "stroke,basilar"
+    },
+    {
+      "id": "EBIR-105",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "Which is a closure device complication?",
+      "options": [
+        "Femoral artery occlusion, infection, embolization, hematoma",
+        "Improved renal function",
+        "Hypoglycemia",
+        "Hearing loss"
+      ],
+      "answer": "A",
+      "explanation": "Closure devices can cause vascular complications; know device-specific risks.",
+      "tags": "access,closure"
+    },
+    {
+      "id": "EBIR-106",
+      "domain": "E. Genitourinary",
+      "type": "mcq",
+      "stem": "Percutaneous nephrolithotomy access is ideally planned by:",
+      "options": [
+        "Blind puncture only",
+        "Imaging-guided calyceal puncture (often posterior calyx) for safe tract",
+        "Arterial puncture",
+        "Urethral access only"
+      ],
+      "answer": "B",
+      "explanation": "Appropriate calyceal access reduces vascular injury and enables stone clearance.",
+      "tags": "pcnl,renal"
+    },
+    {
+      "id": "EBIR-107",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "Portal vein thrombosis in cirrhosis may be managed by:",
+      "options": [
+        "Ignoring always",
+        "Anticoagulation in selected cases, TIPS/transportal recanalization in selected patients",
+        "TACE in all",
+        "No options exist"
+      ],
+      "answer": "B",
+      "explanation": "Management depends on acuity, extent, symptoms, transplant candidacy, and expertise.",
+      "tags": "pvt,portal_vein"
+    },
+    {
+      "id": "EBIR-108",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "case",
+      "stem": "A 67-year-old smoker with right calf claudication at 100m. ABI 0.7. CTA shows short-segment SFA occlusion. Best initial management?",
+      "options": [
+        "Immediate bypass",
+        "Risk factor modification, exercise therapy, best medical therapy; revascularize if lifestyle-limiting despite conservative care",
+        "Primary amputation",
+        "No follow-up"
+      ],
+      "answer": "B",
+      "explanation": "Claudication managed first with supervised exercise, smoking cessation, statin/antiplatelet; intervention for refractory lifestyle-limiting disease.",
+      "tags": "pad,claudication"
+    },
+    {
+      "id": "EBIR-109",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "case",
+      "stem": "A 55-year-old with HCC 4 cm, Child-Pugh A, no portal invasion, single lesion not resectable. Which locoregional option is common?",
+      "options": [
+        "TACE or ablation depending on location/board decision; transplant evaluation if criteria met",
+        "Whipple procedure",
+        "Y-90 contraindicated always",
+        "No treatment"
+      ],
+      "answer": "A",
+      "explanation": "BCLC-guided: ablation/TACE/transplant/ resection depending on stage and anatomy.",
+      "tags": "hcc,treatment"
+    },
+    {
+      "id": "EBIR-110",
+      "domain": "C. Venous / PE / IVC",
+      "type": "case",
+      "stem": "Postpartum woman with massive PE, hypotension, contraindication to systemic lysis due to recent surgery. Next step?",
+      "options": [
+        "No treatment",
+        "Catheter-based thrombectomy/CDT consideration with multidisciplinary team",
+        "Warfarin only and wait",
+        "Compression stockings only"
+      ],
+      "answer": "B",
+      "explanation": "High-risk PE with lysis contraindication: consider catheter-directed/mechanical therapy or surgical embolectomy.",
+      "tags": "pe,postpartum"
+    },
+    {
+      "id": "EBIR-111",
+      "domain": "G. Interventional Oncology",
+      "type": "case",
+      "stem": "During Y-90 mapping, MAA shows 25% lung shunt fraction. What is the concern?",
+      "options": [
+        "No concern",
+        "High lung dose/radiation pneumonitis risk; may need dose reduction or contraindication per calculation",
+        "Better tumor response only",
+        "Proceed with double dose"
+      ],
+      "answer": "B",
+      "explanation": "Lung shunt fraction limits deliverable activity; calculate lung dose.",
+      "tags": "y90,maa"
+    },
+    {
+      "id": "EBIR-112",
+      "domain": "E. Genitourinary",
+      "type": "case",
+      "stem": "A 35-year-old woman with symptomatic uterine fibroids, wishes to avoid hysterectomy. MRI confirms fibroid etiology. Suitable IR option?",
+      "options": [
+        "Uterine artery embolization after counseling",
+        "Portal vein embolization",
+        "TIPS",
+        "Nephrostomy"
+      ],
+      "answer": "A",
+      "explanation": "UAE is an option for symptomatic fibroids in selected patients.",
+      "tags": "uae,fibroid"
+    },
+    {
+      "id": "EBIR-113",
+      "domain": "F. GI / Non-vascular",
+      "type": "case",
+      "stem": "72-year-old with malignant distal biliary obstruction and duodenal obstruction. Needs palliation. Options?",
+      "options": [
+        "Biliary stent (PTC/ERCP) and duodenal stent/enteral bypass planning",
+        "Appendectomy",
+        "Renal ablation",
+        "No palliation possible"
+      ],
+      "answer": "A",
+      "explanation": "Combined biliary and duodenal stenting can palliate double obstruction.",
+      "tags": "biliary,duodenal,stent"
+    },
+    {
+      "id": "EBIR-114",
+      "domain": "H. Neurointervention / Stroke",
+      "type": "case",
+      "stem": "Patient with acute right MCA occlusion, NIHSS 18, last seen well 2 hours ago, CT ASPECTS 9. Next step?",
+      "options": [
+        "Aspirin only and discharge",
+        "IV thrombolysis if eligible + emergent mechanical thrombectomy",
+        "Wait 24 hours",
+        "MRI next week"
+      ],
+      "answer": "B",
+      "explanation": "Early window LVO: thrombolysis if eligible and direct/bridging thrombectomy.",
+      "tags": "stroke,lvo"
+    },
+    {
+      "id": "EBIR-115",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "case",
+      "stem": "After liver biopsy, patient becomes hypotensive and tachycardic. US shows hemoperitoneum. First action?",
+      "options": [
+        "Send home",
+        "Resuscitate (ABC), activate massive transfusion as needed, urgent CT/angiography for embolization or surgery",
+        "Give oral iron",
+        "Schedule repeat biopsy"
+      ],
+      "answer": "B",
+      "explanation": "Post-biopsy hemorrhage: resuscitate and control bleeding (embolization/surgery).",
+      "tags": "biopsy,hemorrhage"
+    },
+    {
+      "id": "EBIR-116",
+      "domain": "I. MSK / Lymphatic / Misc",
+      "type": "case",
+      "stem": "Patient with chylous ascites after retroperitoneal surgery. Conservative therapy fails. IR option?",
+      "options": [
+        "TIPS",
+        "Lymphangiography with thoracic duct/lymphatic leak embolization",
+        "Hepatic artery embolization",
+        "PCN"
+      ],
+      "answer": "B",
+      "explanation": "Lymphatic leak can be treated by lymphangiography and embolization.",
+      "tags": "lymphatic,chylous"
+    },
+    {
+      "id": "EBIR-117",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "case",
+      "stem": "A 60-year-old with painful pulsatile popliteal mass. Duplex shows 3 cm popliteal aneurysm with mural thrombus. Concern?",
+      "options": [
+        "No concern",
+        "Risk of distal embolization/limb ischemia and rupture; vascular surgery/endovascular evaluation",
+        "Treat with antibiotics only",
+        "Compression stockings"
+      ],
+      "answer": "B",
+      "explanation": "Popliteal aneurysms risk thromboembolism and limb threat; repair considered by size/symptoms.",
+      "tags": "popliteal,aneurysm"
+    },
+    {
+      "id": "EBIR-118",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "Which contrast agent property is associated with lower physiologic osmolality?",
+      "options": [
+        "High-osmolar ionic monomer",
+        "Non-ionic low-osmolar or iso-osmolar agents",
+        "Barium sulfate IV",
+        "Room air"
+      ],
+      "answer": "B",
+      "explanation": "Non-ionic low-osmolar/iso-osmolar iodinated agents have better tolerability than older high-osmolar ionic agents.",
+      "tags": "contrast,basics"
+    },
+    {
+      "id": "EBIR-119",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "Air embolism during central venous access is best initially managed by:",
+      "options": [
+        "Place patient in right lateral decubitus immediately only",
+        "Left lateral decubitus (Durant) and Trendelenburg if tolerated, 100% oxygen, support ABCs",
+        "Continue procedure",
+        "Give contrast"
+      ],
+      "answer": "B",
+      "explanation": "Trap air in right atrium apex and prevent RVOT obstruction; give oxygen and resuscitate.",
+      "tags": "complication,air_embolism"
+    },
+    {
+      "id": "EBIR-120",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "The safest way to confirm venous vs arterial access before dilating is:",
+      "options": [
+        "Look at blood color only",
+        "Pressure waveform/pressure transduction or blood gas/fluoro with contrast as appropriate",
+        "Dilate immediately",
+        "Use largest sheath"
+      ],
+      "answer": "B",
+      "explanation": "Color is unreliable; pressure transduction is reliable.",
+      "tags": "access,safety"
+    },
+    {
+      "id": "EBIR-121",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "Informed consent should include:",
+      "options": [
+        "Only benefits",
+        "Procedure, benefits, risks, alternatives, and consequences of no treatment",
+        "No mention of risks",
+        "Signature without discussion"
+      ],
+      "answer": "B",
+      "explanation": "Valid consent requires disclosure and understanding.",
+      "tags": "consent,ethics"
+    },
+    {
+      "id": "EBIR-122",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "mcq",
+      "stem": "Which is a high bleeding-risk IR procedure category (generally)?",
+      "options": [
+        "Superficial venous line removal",
+        "TIPS, renal biopsy, nephrostomy, complex ablation (procedure-dependent)",
+        "Peripheral IV cannula",
+        "Pulse oximetry"
+      ],
+      "answer": "B",
+      "explanation": "High-risk procedures require stricter coagulation management per SIR consensus.",
+      "tags": "bleeding_risk"
+    },
+    {
+      "id": "EBIR-123",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "Stanford Type A aortic dissection involves:",
+      "options": [
+        "Descending aorta only",
+        "Ascending aorta (with or without descending)",
+        "Only abdominal aorta",
+        "Iliac artery only"
+      ],
+      "answer": "B",
+      "explanation": "Type A involves ascending aorta; surgical emergency. Type B starts distal to left subclavian.",
+      "tags": "dissection,aorta"
+    },
+    {
+      "id": "EBIR-124",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "Uncomplicated Type B dissection is usually managed initially with:",
+      "options": [
+        "Emergency open ascending repair",
+        "Optimal medical therapy (BP/HR control) and surveillance",
+        "Routine EVAR in all",
+        "Amputation"
+      ],
+      "answer": "B",
+      "explanation": "Uncomplicated TBAD: anti-impulse therapy (beta-blocker) and imaging follow-up; TEVAR for complications.",
+      "tags": "dissection,typeb"
+    },
+    {
+      "id": "EBIR-125",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "A complication of EVAR requiring urgent attention is:",
+      "options": [
+        "Type II endoleak with shrinking sac",
+        "Type I endoleak with sac expansion",
+        "Stable sac size",
+        "Mild post-implantation fever only"
+      ],
+      "answer": "B",
+      "explanation": "Type I (and III) are high-pressure leaks with rupture risk.",
+      "tags": "evar,endoleak"
+    },
+    {
+      "id": "EBIR-126",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "In peripheral arterial disease, ABI value suggesting calcified non-compressible vessels is:",
+      "options": [
+        "0.9-1.3 normal range",
+        " >1.4 (non-compressible)",
+        "0.5-0.9",
+        "<0.4 only"
+      ],
+      "answer": "B",
+      "explanation": "Very high ABI suggests medial calcification; use toe-brachial index or duplex.",
+      "tags": "pad,abi"
+    },
+    {
+      "id": "EBIR-127",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "mcq",
+      "stem": "Drug-coated balloons in femoropopliteal disease are used to:",
+      "options": [
+        "Increase restenosis",
+        "Reduce neointimal hyperplasia/restenosis compared to plain balloon in suitable lesions",
+        "Replace all stents in every case",
+        "Cause embolization"
+      ],
+      "answer": "B",
+      "explanation": "DCB delivers antiproliferative drug to vessel wall.",
+      "tags": "pad,dcb"
+    },
+    {
+      "id": "EBIR-128",
+      "domain": "C. Venous / PE / IVC",
+      "type": "mcq",
+      "stem": "Virchow's triad includes:",
+      "options": [
+        "Stasis, endothelial injury, hypercoagulability",
+        "Hypertension, diabetes, smoking",
+        "Fever, pain, jaundice",
+        "Cough, dyspnea, hemoptysis"
+      ],
+      "answer": "A",
+      "explanation": "Classic thrombosis risk factors.",
+      "tags": "dvt,basics"
+    },
+    {
+      "id": "EBIR-129",
+      "domain": "C. Venous / PE / IVC",
+      "type": "mcq",
+      "stem": "The most specific sign of massive PE on echo is:",
+      "options": [
+        "LV hypertrophy",
+        "RV strain/McConnell sign in appropriate context",
+        "Mitral stenosis",
+        "Aortic regurgitation"
+      ],
+      "answer": "B",
+      "explanation": "RV dysfunction supports hemodynamic impact of PE.",
+      "tags": "pe,echo"
+    },
+    {
+      "id": "EBIR-130",
+      "domain": "C. Venous / PE / IVC",
+      "type": "mcq",
+      "stem": "Chronic thromboembolic pulmonary hypertension (CTEPH) is treated by:",
+      "options": [
+        "Anticoagulation alone in all",
+        "Pulmonary endarterectomy in eligible patients; BPA/medical therapy in selected cases",
+        "TACE",
+        "IVC filter only"
+      ],
+      "answer": "B",
+      "explanation": "PEA is potentially curative; balloon pulmonary angioplasty for inoperable.",
+      "tags": "pe,cteph"
+    },
+    {
+      "id": "EBIR-131",
+      "domain": "C. Venous / PE / IVC",
+      "type": "mcq",
+      "stem": "Superficial femoral vein is actually a:",
+      "options": [
+        "Superficial vein",
+        "Deep vein (despite name)",
+        "Lymphatic channel",
+        "Artery"
+      ],
+      "answer": "B",
+      "explanation": "SFV is a deep vein; thrombosis is treated as DVT.",
+      "tags": "dvt,anatomy"
+    },
+    {
+      "id": "EBIR-132",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "SAAG (serum-ascites albumin gradient) >=1.1 g/dL suggests:",
+      "options": [
+        "Peritoneal carcinomatosis only",
+        "Portal hypertension",
+        "Pancreatitis only",
+        "Nephrotic syndrome only"
+      ],
+      "answer": "B",
+      "explanation": "High SAAG indicates portal hypertensive ascites.",
+      "tags": "ascites,portal_hypertension"
+    },
+    {
+      "id": "EBIR-133",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "Hepatic venous pressure gradient (HVPG) clinically significant portal hypertension is:",
+      "options": [
+        "<5 mmHg",
+        " >=10 mmHg",
+        ">=5 mmHg only",
+        ">=1 mmHg"
+      ],
+      "answer": "B",
+      "explanation": "HVPG >=10 mmHg is clinically significant; >=12 associated with variceal bleeding risk.",
+      "tags": "hvpg,portal_hypertension"
+    },
+    {
+      "id": "EBIR-134",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "After TIPS, target portosystemic gradient is usually:",
+      "options": [
+        "Increase gradient",
+        "Reduce to <12 mmHg (variceal bleeding) or significant reduction for ascites per protocol",
+        "Zero always",
+        "No measurement needed"
+      ],
+      "answer": "B",
+      "explanation": "Gradient reduction reduces variceal rebleeding/ascites risk; overshunting increases HE.",
+      "tags": "tips,hvpg"
+    },
+    {
+      "id": "EBIR-135",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "mcq",
+      "stem": "Main portal vein thrombosis with cavernoma may be approached by:",
+      "options": [
+        "No options",
+        "Transsplenic or transhepatic portal recanalization/TIPS in selected centers",
+        "Only anticoagulation never",
+        "Hepatic artery ligation"
+      ],
+      "answer": "B",
+      "explanation": "Portal vein recanalization is feasible in selected cases at experienced centers.",
+      "tags": "pvt,portal_vein"
+    },
+    {
+      "id": "EBIR-136",
+      "domain": "E. Genitourinary",
+      "type": "mcq",
+      "stem": "Benign prostatic hyperplasia causing LUTS can be treated by PAE targeting:",
+      "options": [
+        "Renal arteries",
+        "Prostatic arterial supply (often from internal iliac branches)",
+        "Testicular arteries",
+        "Aorta"
+      ],
+      "answer": "B",
+      "explanation": "PAE embolizes prostatic arteries to shrink prostate.",
+      "tags": "pae,bph"
+    },
+    {
+      "id": "EBIR-137",
+      "domain": "E. Genitourinary",
+      "type": "mcq",
+      "stem": "A complication of renal biopsy is:",
+      "options": [
+        "Perinephric hematoma/AV fistula/pseudoaneurysm",
+        "Aortic dissection",
+        "Portal hypertension",
+        "Stroke"
+      ],
+      "answer": "A",
+      "explanation": "Bleeding complications are most important; monitor clinically.",
+      "tags": "renal,biopsy"
+    },
+    {
+      "id": "EBIR-138",
+      "domain": "F. GI / Non-vascular",
+      "type": "mcq",
+      "stem": "Covered self-expanding metal stents in esophagus are useful for:",
+      "options": [
+        "Benign reflux only",
+        "Malignant dysphagia palliation and selected fistula/leak cases",
+        "Appendicitis",
+        "Hemorrhoids"
+      ],
+      "answer": "B",
+      "explanation": "SEMS palliate malignant obstruction; covered stents can seal fistula.",
+      "tags": "esophagus,stent"
+    },
+    {
+      "id": "EBIR-139",
+      "domain": "F. GI / Non-vascular",
+      "type": "mcq",
+      "stem": "Acute nonvariceal upper GI bleeding first-line management is usually:",
+      "options": [
+        "TACE first always",
+        "Endoscopic therapy; IR embolization for refractory bleeding",
+        "Primary surgery in all",
+        "Observation without resuscitation"
+      ],
+      "answer": "B",
+      "explanation": "Endoscopy first; angiographic embolization when endoscopy fails or not feasible.",
+      "tags": "ugi_bleed,embolization"
+    },
+    {
+      "id": "EBIR-140",
+      "domain": "G. Interventional Oncology",
+      "type": "mcq",
+      "stem": "Ablation margin goal for tumors is generally:",
+      "options": [
+        "0 mm",
+        "At least 5-10 mm (A0 ablation) when feasible",
+        "Only tumor center",
+        "No imaging follow-up"
+      ],
+      "answer": "B",
+      "explanation": "Adequate ablative margin reduces local recurrence.",
+      "tags": "ablation,margin"
+    },
+    {
+      "id": "EBIR-141",
+      "domain": "G. Interventional Oncology",
+      "type": "mcq",
+      "stem": "Microwave ablation compared to RFA generally:",
+      "options": [
+        "Is more affected by heat sink",
+        "Can achieve larger/faster ablation zones and is less limited by impedance/charring",
+        "Cannot be used in liver",
+        "Uses freezing"
+      ],
+      "answer": "B",
+      "explanation": "MWA produces larger active heating zone; useful near vessels.",
+      "tags": "mwa,ablation"
+    },
+    {
+      "id": "EBIR-142",
+      "domain": "G. Interventional Oncology",
+      "type": "mcq",
+      "stem": "Cryoablation advantage:",
+      "options": [
+        "Invisible ice ball",
+        "Visible ice ball on CT/MRI and less pain in some settings",
+        "Always no bleeding risk",
+        "No need for planning"
+      ],
+      "answer": "B",
+      "explanation": "Ice ball can be monitored; useful near critical structures in selected cases.",
+      "tags": "cryoablation"
+    },
+    {
+      "id": "EBIR-143",
+      "domain": "H. Neurointervention / Stroke",
+      "type": "mcq",
+      "stem": "Aneurysm coiling vs clipping:",
+      "options": [
+        "Coiling is always open surgery",
+        "Coiling is endovascular; clipping is surgical; choice depends on anatomy/patient factors",
+        "Clipping is endovascular",
+        "Neither treats aneurysm"
+      ],
+      "answer": "B",
+      "explanation": "Both secure aneurysms; multidisciplinary decision.",
+      "tags": "aneurysm,treatment"
+    },
+    {
+      "id": "EBIR-144",
+      "domain": "H. Neurointervention / Stroke",
+      "type": "mcq",
+      "stem": "Dural AV fistula may present with:",
+      "options": [
+        "Tinnitus, bruit, headache, neuro deficit, or hemorrhage depending on venous drainage",
+        "Only knee pain",
+        "Only jaundice",
+        "Asymptomatic always and never bleeds"
+      ],
+      "answer": "A",
+      "explanation": "Presentation depends on location and cortical venous reflux.",
+      "tags": "davf,neuro"
+    },
+    {
+      "id": "EBIR-145",
+      "domain": "I. MSK / Lymphatic / Misc",
+      "type": "mcq",
+      "stem": "Image-guided bone biopsy should:",
+      "options": [
+        "Avoid planned surgical resection tract considerations",
+        "Consider oncologic surgical plan/needle track when malignancy suspected",
+        "Always use largest device without planning",
+        "Never use CT guidance"
+      ],
+      "answer": "B",
+      "explanation": "Coordinate with orthopedic oncology; biopsy tract may need resection.",
+      "tags": "biopsy,msk"
+    },
+    {
+      "id": "EBIR-146",
+      "domain": "I. MSK / Lymphatic / Misc",
+      "type": "mcq",
+      "stem": "Genicular artery embolization is an emerging treatment for:",
+      "options": [
+        "Acute fracture",
+        "Knee osteoarthritis pain refractory to conservative therapy (selected patients)",
+        "ACL tear acute repair",
+        "Hip dislocation"
+      ],
+      "answer": "B",
+      "explanation": "GAE targets synovial hyperemia in OA; evidence evolving.",
+      "tags": "gae,msk"
+    },
+    {
+      "id": "EBIR-147",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "case",
+      "stem": "A patient on DOAC (apixaban) needs elective high-bleeding-risk biopsy. Creatinine normal. Usual plan?",
+      "options": [
+        "Proceed without holding",
+        "Hold apixaban (typically 48h for high-risk, per agent/renal function) and restart when hemostasis adequate",
+        "Give vitamin K only",
+        "Bridge with LMWH in all low-risk patients"
+      ],
+      "answer": "B",
+      "explanation": "DOAC interruption depends on drug, renal function, and bleed risk; bridging usually not needed for DOACs.",
+      "tags": "doac,perioperative"
+    },
+    {
+      "id": "EBIR-148",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "case",
+      "stem": "A patient with acute limb ischemia Rutherford I (viable limb). Next step?",
+      "options": [
+        "Emergency amputation",
+        "Urgent imaging/vascular assessment and anticoagulation; plan revascularization",
+        "Discharge without treatment",
+        "High-dose steroids"
+      ],
+      "answer": "B",
+      "explanation": "Rutherford I: viable, not immediately threatened but needs timely workup/treatment.",
+      "tags": "ali,rutherford"
+    },
+    {
+      "id": "EBIR-149",
+      "domain": "D. Hepatobiliary / Portal Hypertension",
+      "type": "case",
+      "stem": "Post-liver transplant patient develops rising bilirubin and biliary dilation. Likely issue?",
+      "options": [
+        "Portal vein aneurysm",
+        "Biliary stricture/leak; evaluate with MRCP/US and consider ERCP/PTC drainage",
+        "Appendicitis",
+        "Renal stone"
+      ],
+      "answer": "B",
+      "explanation": "Biliary complications are common post-transplant; drainage/stricture management often IR/endoscopy.",
+      "tags": "transplant,biliary"
+    },
+    {
+      "id": "EBIR-150",
+      "domain": "E. Genitourinary",
+      "type": "case",
+      "stem": "Young male with left varicocele, infertility, reflux on Doppler. IR option?",
+      "options": [
+        "Right renal ablation",
+        "Left gonadal vein embolization",
+        "TIPS",
+        "Prostate artery embolization"
+      ],
+      "answer": "B",
+      "explanation": "Varicocele embolization is minimally invasive alternative to surgery.",
+      "tags": "varicocele"
+    },
+    {
+      "id": "EBIR-151",
+      "domain": "G. Interventional Oncology",
+      "type": "case",
+      "stem": "HCC patient with main portal vein tumor thrombus, Child-Pugh A, no extrahepatic disease. TACE risk?",
+      "options": [
+        "No risk",
+        "Relatively contraindicated/needs caution; consider Y-90 or systemic therapy depending on selection",
+        "Best treated by blind ablation",
+        "Always curative with TACE alone"
+      ],
+      "answer": "B",
+      "explanation": "Main PVT increases ischemic complication risk with conventional TACE; select carefully.",
+      "tags": "hcc,pvt"
+    },
+    {
+      "id": "EBIR-152",
+      "domain": "F. GI / Non-vascular",
+      "type": "case",
+      "stem": "Patient with infected pancreatic necrosis and walled-off necrosis, worsening sepsis. Step-up approach includes:",
+      "options": [
+        "Immediate open necrosectomy in all first",
+        "Antibiotics/support, drainage (endoscopic/percutaneous) first, minimally invasive necrosectomy if needed",
+        "No intervention",
+        "TACE"
+      ],
+      "answer": "B",
+      "explanation": "Step-up approach favors less invasive drainage first.",
+      "tags": "pancreas,won"
+    },
+    {
+      "id": "EBIR-153",
+      "domain": "H. Neurointervention / Stroke",
+      "type": "case",
+      "stem": "Patient with sudden worst headache, CT shows SAH. CTA shows anterior communicating aneurysm. Key next step?",
+      "options": [
+        "Discharge",
+        "Neuro ICU care and early aneurysm securing (coil/clip)",
+        "Start warfarin",
+        "Lumbar puncture delay only in all cases"
+      ],
+      "answer": "B",
+      "explanation": "Secure aneurysm to prevent rebleeding.",
+      "tags": "sah,aneurysm"
+    },
+    {
+      "id": "EBIR-154",
+      "domain": "C. Venous / PE / IVC",
+      "type": "case",
+      "stem": "Cancer patient with acute DVT and contraindication to anticoagulation due to active GI bleed. Best option?",
+      "options": [
+        "No protection",
+        "IVC filter placement and reassess anticoagulation when safe",
+        "Full-dose lysis",
+        "Aspirin only"
+      ],
+      "answer": "B",
+      "explanation": "Filter indicated when anticoagulation contraindicated in acute proximal DVT/PE.",
+      "tags": "ivc,dvt"
+    },
+    {
+      "id": "EBIR-155",
+      "domain": "I. MSK / Lymphatic / Misc",
+      "type": "case",
+      "stem": "Painful sacral insufficiency fracture in elderly, failed conservative therapy. IR option?",
+      "options": [
+        "Sacroplasty",
+        "TIPS",
+        "Cholecystostomy",
+        "Carotid stent"
+      ],
+      "answer": "A",
+      "explanation": "Sacroplasty can provide pain relief in selected insufficiency fractures.",
+      "tags": "sacroplasty,msk"
+    },
+    {
+      "id": "EBIR-156",
+      "domain": "A. General IR / Safety / Pharmacology",
+      "type": "case",
+      "stem": "During procedure, patient becomes sedated with shallow respirations after midazolam/fentanyl. Immediate step?",
+      "options": [
+        "Give more fentanyl",
+        "Airway support, oxygen, stimulation, consider naloxone/flumazenil as appropriate",
+        "Start antibiotics",
+        "Continue procedure"
+      ],
+      "answer": "B",
+      "explanation": "Recognize oversedation/respiratory depression; support airway first.",
+      "tags": "sedation,complication"
+    },
+    {
+      "id": "EBIR-157",
+      "domain": "B. Aortic / Peripheral Arterial",
+      "type": "case",
+      "stem": "Diabetic foot with non-healing ulcer and tibial disease on angiography. Goal of revascularization?",
+      "options": [
+        "Cosmetic",
+        "Restore inline flow to wound bed (angiosome-directed where feasible) for healing",
+        "Increase claudication distance only",
+        "No role for revascularization"
+      ],
+      "answer": "B",
+      "explanation": "Limb salvage requires adequate perfusion to wound.",
+      "tags": "cli,angiosome"
+    }
+  ]
+}
