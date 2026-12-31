@@ -17,11 +17,13 @@ No fluff. No gatekeeping. Just the good stuff — the way a good senior would ha
 - **Before a case:** read a Radiology Assistant/Radiopaedia summary, then listen to a BackTable episode on the same procedure.
 - **After a case:** note what you learned and look up one guideline.
 - **Weekly:** one podcast, one article, one case review. Small reps compound fast.
+- **Exam season:** use the [Exam Prep](#-exam-prep-dm--drnb-ir--ebir) section for NBE DrNB/DM IR papers and official EBIR sample questions.
 
 ---
 
 ## 📑 Table of Contents
 - [Start Here](#-start-here)
+- [Exam Prep: DM / DrNB IR & EBIR](#-exam-prep-dm--drnb-ir--ebir)
 - [International & Regional Societies](#-international--regional-societies)
 - [Guidelines & Standards](#-guidelines--standards)
 - [Textbooks, FOAMrad & Learning Platforms](#-textbooks-foamrad--learning-platforms)
@@ -48,6 +50,33 @@ No fluff. No gatekeeping. Just the good stuff — the way a good senior would ha
    The go-to wiki for anatomy, procedures, and quick, reliable refreshers.
 
 ---
+
+## 📝 Exam Prep: DM / DrNB IR & EBIR
+*High-yield, official exam resources. No rumours — only primary sources and real question papers.*
+
+### India — DM / DrNB Interventional Radiology (NBE)
+- [NBE Question Paper Portal](https://natboard.edu.in/viewnbeexam?exam=quespaper) — Official NBEMS portal for previous question papers (search/select specialty & session). Use this for DM/DrNB papers across sessions.
+- [DrNB Interventional Radiology Curriculum (NBE)](https://staged.natboard.edu.in/viewNBEprogrammes?DNB=DrNB&NBE=Curriculum%20for%20DrNB%20Interventional%20Radiology) — Official curriculum/syllabus (programme goals, syllabus, logbook, reading list).
+
+**DrNB Interventional Radiology — Previous Question Papers (NBE, direct PDFs):**
+- Dec 2022: [Paper I](https://natboard.edu.in/natboard-data/QuestionPaper/DEC22/DrNB%20INTERVENTIONAL%20RADIOLOGY%20Paper1.pdf) | [Paper II](https://natboard.edu.in/natboard-data/QuestionPaper/DEC22/DrNB%20INTERVENTIONAL%20RADIOLOGY%20Paper2.pdf) | [Paper III](https://natboard.edu.in/natboard-data/QuestionPaper/DEC22/DrNB%20INTERVENTIONAL%20RADIOLOGY%20Paper3.pdf)
+- Apr 2023: [Paper I](https://natboard.edu.in/natboard-data/QuestionPaper/APR23/DrNB%20INTERVENTIONAL%20RADIOLOGY%20Paper1.pdf) | [Paper II](https://natboard.edu.in/natboard-data/QuestionPaper/APR23/DrNB%20INTERVENTIONAL%20RADIOLOGY%20Paper2.pdf) | [Paper III](https://natboard.edu.in/natboard-data/QuestionPaper/APR23/DrNB%20INTERVENTIONAL%20RADIOLOGY%20Paper3.pdf)
+- Oct 2023: [Paper I](https://natboard.edu.in/natboard-data/QuestionPaper/OCT23/DrNB%20INTERVENTIONAL%20RADIOLOGY%20Paper1.pdf) | [Paper II](https://natboard.edu.in/natboard-data/QuestionPaper/OCT23/DrNB%20INTERVENTIONAL%20RADIOLOGY%20Paper2.pdf) | [Paper III](https://natboard.edu.in/natboard-data/QuestionPaper/OCT23/DrNB%20INTERVENTIONAL%20RADIOLOGY%20Paper3.pdf)
+- Oct 2025: [Paper I](https://natboard.edu.in/natboard-data/QuestionPaper/DrNB_OCT25/DrNB%20INTERVENTIONAL%20RADIOLOGY%20Paper1.pdf) | [Paper II](https://natboard.edu.in/natboard-data/QuestionPaper/DrNB_OCT25/DrNB%20INTERVENTIONAL%20RADIOLOGY%20Paper2.pdf) | [Paper III](https://natboard.edu.in/natboard-data/QuestionPaper/DrNB_OCT25/DrNB%20INTERVENTIONAL%20RADIOLOGY%20Paper3.pdf)
+
+*Tip: DrNB/DM theory papers are descriptive (10 questions, 180 min). Practice writing structured answers: indication → technique → complications → evidence/guideline.*
+
+### Europe — EBIR (European Board of Interventional Radiology)
+- [EBIR (CIRSE) — Official page](https://www.cirse.org/certification/ebir/) — Certification overview, eligibility, dates, and application.
+- [EBIR Exam Structure](https://cirse.org/education/ebir/ebir-examination-structure) — Format, timing, marking, and blueprint.
+- [EBIR How to Prepare](https://cirse.org/certification/ebir/how-to-prepare) — Official prep strategy and recommended resources.
+- [European Curriculum & Syllabus for IR (CIRSE)](https://www.cirse.org/education/ebir/european-curriculum-and-syllabus-for-interventional-radiology/) — The exam blueprint; map your revision to this.
+- [EBIR Sample Questions — General Clinical Practice (PDF)](https://cirse.org/wp-content/uploads/2024/03/EBIR-Sample-Questions_general-clinical-practice_English.pdf) — Official sample MCQs (single best answer) with answers.
+- [EBIR Sample Questions — Clinical Case Scenarios](https://cirse.org/certification/ebir/how-to-prepare) — Official case-scenario format (see "How to prepare" for case scenario samples/guidance).
+- [EBIR Practice Questions — Clinical Case Scenarios (CIRSE Academy)](https://cirse.org/courses/ebir-practice-questions-clinical-case-scenarios) — Timed practice cases matching EBIR format (CIRSE resource).
+- [CIRSE Library (EBIR preparation)](https://library.cirse.org/) — Lectures and courses mapped to the curriculum (CIRSE login/membership as applicable).
+
+*Tip: Build revision around the European Curriculum & Syllabus. Do the official sample questions early to calibrate style, then drill weak domains.*
 
 ## 🌍 International & Regional Societies
 *The professional homes of IR — guidelines, education, conferences, and community.*
